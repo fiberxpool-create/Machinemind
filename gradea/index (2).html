@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050811" />
+  <title>GradeA Academy — RBI Grade A General &amp; CSG 2027 Preparation Suite | MachineMind</title>
+  <meta name="description" content="Prepare smarter for RBI Grade A General &amp; CSG 2027 with GradeA Academy by MachineMind. Structured study resources, practice questions, full PYQ mock quiz, Descriptive English simulator, GA Hub, GD &amp; Interview prep, and 21-day countdown tracker." />
+  <meta name="keywords" content="RBI Grade A preparation, RBI Grade A 2027, RBI Grade A General preparation, RBI Grade A CSG preparation, RBI Grade A mock test, RBI Grade A study material" />
+  <link rel="canonical" href="https://machinemind.in/gradea/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://machinemind.in/gradea/" />
+  <meta property="og:title" content="GradeA Academy — Your RBI Grade A Journey Starts Here" />
+  <meta property="og:description" content="Structured study resources, exam-focused practice questions, mock tests, Descriptive English &amp; GD/Interview prep for RBI Grade A General &amp; CSG." />
+  <meta property="og:site_name" content="GradeA Academy by MachineMind" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GradeA Academy — RBI Grade A General &amp; CSG 2027 Preparation" />
+  <meta name="twitter:description" content="Start free preparation for RBI Grade A General &amp; CSG with structured practice rooms, GA Hub, PYQ mock quiz &amp; 21-day tracker." />
+
+  <style>
+    :root {
+      --bg: #050811;
+      --bg-elev: #0a101d;
+      --card: #0e1626;
+      --card-2: #131e33;
+      --border: #1d2b44;
+      --border-hi: #2f466e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #00e5ff;
+      --blue: #3b82f6;
+      --gold: #f5b841;
+      --emerald: #10b981;
+      --crimson: #ef4444;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      min-height: 100vh;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(0, 229, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 88% 0%, rgba(245, 184, 65, 0.06) 0%, transparent 38%);
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 68px; /* space for mobile sticky CTA */
+    }
+    @media (min-width: 769px) { body { padding-bottom: 0; } }
+
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border-hi); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--cyan); }
+
+    .container { max-width: 1280px; width: 100%; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .items-center { align-items: center; }
+    .justify-between { justify-content: space-between; }
+    .gap-1 { gap: 4px; }
+    .gap-2 { gap: 8px; }
+    .gap-3 { gap: 12px; }
+    .gap-4 { gap: 16px; }
+    .mt-2 { margin-top: 8px; }
+    .mt-3 { margin-top: 12px; }
+    .mt-4 { margin-top: 16px; }
+    .mb-2 { margin-bottom: 8px; }
+    .mb-3 { margin-bottom: 12px; }
+    .mb-4 { margin-bottom: 16px; }
+    .mono { font-family: var(--mono); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+    /* Sticky Top Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(5, 8, 17, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      height: 64px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      min-width: 0;
+    }
+    .brand-mark {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.16), rgba(59, 130, 246, 0.16));
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #fff;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    .brand-title span { color: var(--gold); }
+    .brand-sub {
+      font-size: 0.66rem;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      display: block;
+      white-space: nowrap;
+    }
+
+    .topbar-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .countdown-pill {
+      font-family: var(--mono);
+      font-size: 0.71rem;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(0, 229, 255, 0.09);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      padding: 6px 10px;
+      border-radius: 99px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .pulse-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--cyan);
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .icon-btn {
+      appearance: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .icon-btn:hover { border-color: var(--cyan); color: var(--cyan); }
+    .menu-btn {
+      appearance: none;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      color: var(--cyan);
+      width: 42px; height: 38px;
+      border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer;
+    }
+    .menu-btn:hover { background: var(--cyan); color: #050811; }
+
+    @media (max-width: 480px) {
+      .hide-xs { display: none !important; }
+      .brand-title { font-size: 0.96rem; }
+      .countdown-pill { font-size: 0.65rem; padding: 5px 8px; }
+    }
+
+    /* Slide-over Drawer */
+    .drawer-backdrop {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,0.68);
+      backdrop-filter: blur(4px);
+      z-index: 60;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed; top: 0; right: 0; bottom: 0;
+      width: min(330px, 88vw);
+      background: #080d18;
+      border-left: 1px solid var(--border);
+      z-index: 70;
+      transform: translateX(100%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex; flex-direction: column;
+      padding: 18px 16px calc(20px + env(safe-area-inset-bottom));
+      overflow-y: auto;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-item {
+      appearance: none; width: 100%; text-align: left;
+      background: var(--card); border: 1px solid var(--border);
+      color: var(--text); padding: 12px 13px; border-radius: 11px;
+      font-size: 0.85rem; font-weight: 600; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 8px; transition: all 0.14s ease;
+    }
+    .drawer-item:hover { border-color: var(--border-hi); background: var(--card-2); }
+    .drawer-item.active { background: rgba(0,229,255,0.12); border-color: var(--cyan); color: var(--cyan); }
+
+    /* Main */
+    main { flex: 1; padding: 18px 0 40px; }
+    .tab-panel { animation: fadeUp 0.18s ease-out; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      transition: border-color 0.16s ease;
+    }
+    @media (min-width: 640px) { .card { padding: 20px; } }
+    .card:hover { border-color: var(--border-hi); }
+    .card-title { font-size: 0.98rem; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px; }
+    .card-sub { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+
+    .grid { display: grid; gap: 14px; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .grid-3 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .grid-6 { grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 640px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .grid-6 { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 960px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+      .grid-6 { grid-template-columns: repeat(6, 1fr); }
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(145deg, #0b1529 0%, #091224 55%, #0d1c34 100%);
+      border: 1px solid rgba(0, 229, 255, 0.25);
+      border-radius: 18px;
+      padding: 22px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    @media (min-width: 768px) { .hero { padding: 34px 32px; } }
+    .hero::after {
+      content: "";
+      position: absolute; top: -60px; right: -60px;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(0,229,255,0.14), transparent 70%);
+      pointer-events: none;
+    }
+    .hero h1 {
+      font-size: clamp(1.55rem, 4.5vw, 2.45rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: #fff;
+      margin-top: 10px;
+    }
+    .hero h1 span { color: var(--cyan); }
+    .hero-sub {
+      font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+      color: #cbd5e1;
+      margin-top: 10px;
+      max-width: 680px;
+    }
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 16px;
+    }
+    .hero-chip {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border-hi);
+      padding: 5px 10px;
+      border-radius: 99px;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    @media (max-width: 480px) {
+      .hero-actions .btn { width: 100%; }
+    }
+    .exam-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .exam-strip strong { color: #fff; }
+
+    /* Buttons */
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-hi);
+      background: var(--card-2);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 11px 16px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      transition: all 0.15s ease;
+      text-decoration: none !important;
+    }
+    .btn:hover { border-color: var(--cyan); background: #192640; }
+    .btn-sm { padding: 6px 11px; font-size: 0.73rem; min-height: 34px; }
+    .btn-cyan {
+      background: var(--cyan); color: #050811; border-color: var(--cyan);
+      box-shadow: 0 4px 18px rgba(0,229,255,0.22);
+    }
+    .btn-cyan:hover { background: #33ebff; }
+    .btn-gold {
+      background: linear-gradient(135deg, #f5b841, #e09c1f);
+      color: #050811; border-color: #f5b841;
+    }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .btn-blue { background: rgba(59,130,246,0.16); color: #93c5fd; border-color: rgba(59,130,246,0.45); }
+    .btn-emerald { background: rgba(16,185,129,0.16); color: #6ee7b7; border-color: rgba(16,185,129,0.45); }
+    .btn-amber { background: rgba(245,158,11,0.16); color: #fcd34d; border-color: rgba(245,158,11,0.45); }
+    .btn-crimson { background: rgba(239,68,68,0.16); color: #fca5a5; border-color: rgba(239,68,68,0.45); }
+    .btn-wa { background: rgba(37, 211, 102, 0.16); color: #4ade80; border-color: rgba(37, 211, 102, 0.45); }
+    .btn-wa:hover { background: rgba(37, 211, 102, 0.25); }
+
+    /* Pills & Dots */
+    .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .dot.cyan { background: var(--cyan); }
+    .dot.blue { background: var(--blue); }
+    .dot.gold { background: var(--gold); }
+    .dot.emerald { background: var(--emerald); }
+    .dot.amber { background: #f59e0b; }
+    .dot.crimson { background: var(--crimson); }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-family: var(--mono);
+      font-size: 0.67rem;
+      padding: 3px 8px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .pill.cyan { color: var(--cyan); border-color: rgba(0,229,255,0.4); background: rgba(0,229,255,0.1); }
+    .pill.blue { color: #93c5fd; border-color: rgba(59,130,246,0.45); background: rgba(59,130,246,0.12); }
+    .pill.gold { color: var(--gold); border-color: rgba(245,184,65,0.45); background: rgba(245,184,65,0.12); }
+    .pill.emerald { color: #6ee7b7; border-color: rgba(16,185,129,0.45); background: rgba(16,185,129,0.12); }
+    .pill.amber { color: #fcd34d; border-color: rgba(245,158,11,0.45); background: rgba(245,158,11,0.12); }
+    .pill.crimson { color: #fca5a5; border-color: rgba(239,68,68,0.45); background: rgba(239,68,68,0.12); }
+
+    /* Horizontal Scrollable Chips on Mobile */
+    .chip-row {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 6px;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .chip-row::-webkit-scrollbar { display: none; }
+    @media (min-width: 768px) { .chip-row { flex-wrap: wrap; overflow-x: visible; } }
+
+    .chip {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
+    }
+    .chip:hover { color: #fff; border-color: var(--border-hi); }
+    .chip.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+    /* Form Controls (16px prevents iOS auto-zoom) */
+    input, select, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      outline: none;
+    }
+    @media (min-width: 768px) { input, select, textarea { font-size: 0.85rem; } }
+    input:focus, select:focus, textarea:focus { border-color: var(--cyan); }
+    textarea { resize: vertical; }
+
+    /* Journey Steps */
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .step-num {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    /* Dashboard Tiles */
+    .tile {
+      appearance: none; width: 100%; text-align: left;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px;
+      cursor: pointer; color: var(--text);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      transition: all 0.16s ease;
+    }
+    .tile:hover { border-color: var(--cyan); transform: translateY(-2px); background: var(--card-2); }
+    .tile-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .tile-icon {
+      width: 38px; height: 38px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border);
+    }
+
+    /* Pricing Cards */
+    .plan-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .plan-card.featured {
+      border-color: var(--gold);
+      background: linear-gradient(160deg, #111b30, #0d1526);
+    }
+    .plan-price { font-size: 1.9rem; font-weight: 800; color: #fff; font-family: var(--mono); }
+    .plan-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.82rem; color: #cbd5e1; }
+    .plan-list li { display: flex; align-items: flex-start; gap: 8px; }
+
+    /* Room Switcher */
+    .room-btn {
+      appearance: none; text-align: left;
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 11px; padding: 10px 11px;
+      cursor: pointer; color: var(--text);
+      transition: all 0.15s ease;
+    }
+    .room-btn:hover { border-color: var(--border-hi); }
+    .room-btn.active { background: rgba(0,229,255,0.12); border-color: var(--cyan); }
+
+    /* MCQ Options */
+    .options-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+    @media (min-width: 640px) { .options-grid { grid-template-columns: repeat(2, 1fr); } }
+    .opt-btn {
+      appearance: none; width: 100%; text-align: left;
+      background: var(--bg); border: 1px solid var(--border);
+      color: var(--text); padding: 11px 12px; min-height: 44px;
+      border-radius: 10px; cursor: pointer; font-size: 0.83rem;
+      display: flex; align-items: center; gap: 10px;
+      transition: all 0.14s ease;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--cyan); }
+    .opt-btn:disabled { cursor: default; }
+    .opt-btn.correct { background: rgba(16,185,129,0.14); border-color: var(--emerald); color: #6ee7b7; }
+    .opt-btn.wrong { background: rgba(239,68,68,0.14); border-color: var(--crimson); color: #fca5a5; }
+    .opt-key {
+      font-family: var(--mono); font-size: 0.72rem; font-weight: 700;
+      width: 24px; height: 24px; border-radius: 6px;
+      background: rgba(255,255,255,0.06);
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .exp-box {
+      margin-top: 12px; padding: 11px 13px; border-radius: 10px;
+      background: var(--bg); border: 1px solid var(--border);
+      font-size: 0.8rem; color: #cbd5e1;
+    }
+
+    /* Progress & Tracker */
+    .progress-track { width: 100%; height: 9px; background: var(--bg); border: 1px solid var(--border); border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--blue), var(--cyan)); border-radius: 99px; transition: width 0.35s ease; }
+
+    .day-card {
+      appearance: none; width: 100%; text-align: left;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 13px;
+      display: flex; align-items: flex-start; gap: 11px;
+      cursor: pointer; color: var(--text);
+    }
+    .day-card.done { background: rgba(16,185,129,0.08); border-color: rgba(16,185,129,0.45); }
+    .chk {
+      width: 18px; height: 18px; border-radius: 5px;
+      border: 1.5px solid var(--border-hi);
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-top: 2px; flex-shrink: 0; font-size: 0.72rem; font-weight: 800;
+    }
+    .day-card.done .chk { background: var(--emerald); border-color: var(--emerald); color: #050811; }
+    .day-card.done .day-txt { text-decoration: line-through; opacity: 0.72; }
+
+    /* Confidence buttons */
+    .conf-btn {
+      appearance: none; padding: 6px 11px; border-radius: 7px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: var(--muted); font-size: 0.73rem; font-weight: 600; cursor: pointer;
+    }
+    .conf-btn.active-low { background: rgba(239,68,68,0.18); border-color: var(--crimson); color: #fca5a5; }
+    .conf-btn.active-med { background: rgba(245,158,11,0.18); border-color: var(--amber); color: #fcd34d; }
+    .conf-btn.active-high { background: rgba(16,185,129,0.18); border-color: var(--emerald); color: #6ee7b7; }
+
+    /* Sticky Mobile CTA Bar */
+    .mobile-sticky-cta {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 45;
+      background: rgba(5, 8, 17, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    @media (min-width: 769px) { .mobile-sticky-cta { display: none; } }
+
+    /* Toasts */
+    #toasts { position: fixed; right: 16px; bottom: 78px; z-index: 80; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+    @media (min-width: 769px) { #toasts { bottom: 16px; } }
+    .toast {
+      padding: 9px 13px; border-radius: 10px;
+      background: var(--card-2); border: 1px solid var(--cyan);
+      color: var(--cyan); font-size: 0.78rem; font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+      transition: opacity 0.25s ease;
+    }
+    .toast.red { border-color: var(--crimson); color: #fca5a5; }
+    .toast.green { border-color: var(--emerald); color: #6ee7b7; }
+    .toast.amber { border-color: var(--amber); color: #fcd34d; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: rgba(5, 8, 17, 0.9);
+    }
+    footer strong { color: #fff; font-weight: 700; }
+    .section-heading { font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <input type="file" id="backupInput" accept=".json,application/json" class="hidden" aria-label="Import backup JSON file" />
+
+  <!-- STICKY HEADER -->
+  <header>
+    <div class="container topbar">
+      <div class="brand" id="brand-home" role="button" tabindex="0" aria-label="GradeA Academy Home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">GRADEA <span>ACADEMY</span></span>
+          <span class="brand-sub">An education initiative by MachineMind</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="countdown-pill" title="Countdown to 18 Jan 2027">
+          <span class="pulse-dot"></span>
+          <span id="header-countdown">--d --h --m</span>
+        </div>
+        <button class="icon-btn hide-xs" id="btn-export-all" title="Export Backup JSON" aria-label="Export Backup JSON">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+        </button>
+        <button class="icon-btn hide-xs" id="btn-import-all" title="Import Backup JSON" aria-label="Import Backup JSON">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M17 8l-5-5-5 5M12 3v12"/></svg>
+        </button>
+        <button class="menu-btn" id="btn-open-drawer" aria-label="Open Navigation Menu" title="Open Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SLIDE-OVER NAVIGATION DRAWER -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Sections Navigation">
+    <div class="flex items-center justify-between mb-4">
+      <div>
+        <div style="font-size:1.05rem; font-weight:800; color:#fff;">GRADEA <span style="color:var(--gold);">ACADEMY</span></div>
+        <div style="font-size:0.7rem; color:var(--muted);">8 Preparation Modules</div>
+      </div>
+      <button class="icon-btn" id="btn-close-drawer" aria-label="Close Menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <button class="drawer-item active" data-tab="home">1. Home &amp; Tile Dashboard <span class="pill cyan">Hub</span></button>
+    <button class="drawer-item" data-tab="practice">2. Section Practice <span class="pill blue">6 Rooms</span></button>
+    <button class="drawer-item" data-tab="ga">3. GA Hub &amp; Live Updates <span class="pill amber" id="d-ga">22</span></button>
+    <button class="drawer-item" data-tab="mock">4. Full PYQ Mock Quiz <span class="pill cyan" id="d-mock">56 Qs</span></button>
+    <button class="drawer-item" data-tab="descriptive">5. Descriptive English <span class="pill emerald">8E + 3P</span></button>
+    <button class="drawer-item" data-tab="interview">6. GD &amp; Interview Prep <span class="pill crimson">40M</span></button>
+    <button class="drawer-item" data-tab="errorlog">7. Error Log &amp; Cheat Sheet <span class="pill crimson" id="d-err">0</span></button>
+    <button class="drawer-item" data-tab="tracker">8. 21-Day Countdown Tracker <span class="pill emerald" id="d-trk">0/21</span></button>
+
+    <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border);">
+      <a class="btn btn-wa" style="width:100%;" href="https://wa.me/918826523944?text=Hi%20GradeA%20Academy%2C%20I%20want%20help%20with%20RBI%20Grade%20A%20preparation." target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click', {placement:'drawer'})">
+        Contact on WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main class="container">
+
+    <!-- ========================================================= -->
+    <!-- 1. HOME & TILE DASHBOARD                                  -->
+    <!-- ========================================================= -->
+    <section id="tab-home" class="tab-panel">
+
+      <!-- FIRST-VISIT HERO -->
+      <div class="hero mb-4">
+        <span class="pill gold">RBI Grade A General &amp; CSG • 2026–27 Cycle</span>
+        <h1>Your <span>RBI Grade A</span> Journey Starts Here.</h1>
+        <p class="hero-sub">
+          Prepare smarter with structured study resources, practice questions and exam-focused learning for RBI Grade A General &amp; CSG.
+        </p>
+
+        <div class="hero-highlights" aria-label="Core Preparation Areas">
+          <span class="hero-chip">Reasoning</span>
+          <span class="hero-chip">Quantitative Aptitude</span>
+          <span class="hero-chip">English</span>
+          <span class="hero-chip">General Awareness</span>
+          <span class="hero-chip">Mock Practice</span>
+          <span class="hero-chip">Descriptive English</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-cyan" id="cta-start-free">START FREE PREPARATION →</button>
+          <button class="btn" id="cta-explore-plan">EXPLORE THE STUDY PLAN</button>
+        </div>
+
+        <div class="exam-strip">
+          <span>Target Exam Date: <strong>18 Jan 2027</strong></span>
+          <span>Vacancies: <strong style="color:var(--gold);">40</strong></span>
+          <span>Paper I: <strong>170 Qs / 170M / 135m (-0.33)</strong></span>
+          <span>Paper II: <strong>30M / 45m</strong></span>
+          <span>GD + Interview: <strong>40M</strong></span>
+          <span>Total: <strong style="color:var(--emerald);">240 Marks</strong></span>
+        </div>
+      </div>
+
+      <!-- 4-STEP STUDENT JOURNEY -->
+      <div class="mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="section-heading">How Your Preparation Works</h2>
+            <div class="card-sub">Follow a structured path from free practice to full exam readiness.</div>
+          </div>
+          <button class="btn btn-sm btn-blue" onclick="goTab('practice'); trackEvent('practice_started',{placement:'journey'})">Try a Practice Question</button>
+        </div>
+        <div class="grid grid-4">
+          <div class="step-card">
+            <div class="step-num">STEP 1</div>
+            <div style="font-weight:700; color:#fff; margin-bottom:4px;">Explore free preparation</div>
+            <div style="font-size:0.78rem; color:var(--muted);">Access Reasoning, Quant, English, GA Hub, cheat sheets &amp; the 21-day study plan at ₹0.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">STEP 2</div>
+            <div style="font-weight:700; color:#fff; margin-bottom:4px;">Practise exam-level questions</div>
+            <div style="font-size:0.78rem; color:var(--muted);">Attempt timed MCQs with +1.00 / -0.33 scoring, source labels &amp; instant explanations.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">STEP 3</div>
+            <div style="font-weight:700; color:#fff; margin-bottom:4px;">Track your progress</div>
+            <div style="font-size:0.78rem; color:var(--muted);">Auto-sync mistakes to your Error Log and tick off daily Paper I &amp; Paper II goals.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">STEP 4</div>
+            <div style="font-weight:700; color:#fff; margin-bottom:4px;">Unlock additional resources</div>
+            <div style="font-size:0.78rem; color:var(--muted);">Upgrade anytime to Starter (₹99) or Complete (₹199) one-time via WhatsApp support.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 PREPARATION MODULES TILE GRID -->
+      <div class="mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="section-heading">All 8 Preparation Modules</h2>
+            <div class="card-sub">Everything works offline with localStorage progress saving.</div>
+          </div>
+          <span class="pill cyan" id="home-progress-summary">0 Solved • 0% Acc</span>
+        </div>
+
+        <div class="grid grid-3" id="home-tiles">
+          <button class="tile" onclick="goTab('practice'); trackEvent('practice_started',{placement:'tile'})">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--cyan); background:rgba(0,229,255,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              </div>
+              <span class="pill emerald">Free • 6 Rooms</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">Section Practice</div>
+              <div style="font-size:0.78rem; color:var(--muted);">Reasoning, Quant/DI, English, GA, Descriptive &amp; GD/Interview with section timers.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:var(--cyan);" id="tile-stat-solved">0 Solved • 0% Acc</div>
+          </button>
+
+          <button class="tile" onclick="goTab('ga')">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--gold); background:rgba(245,184,65,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
+              </div>
+              <span class="pill gold">Free • RSS + JSON</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">GA Hub &amp; Live Updates</div>
+              <div style="font-size:0.78rem; color:var(--muted);">Dec 2026 RBI updates, live RSS fetcher, manual note/MCQ add &amp; JSON batch import.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:var(--gold);" id="tile-stat-ga">22 GA Qs • 3+ Updates</div>
+          </button>
+
+          <button class="tile" onclick="goTab('mock'); trackEvent('practice_started',{placement:'mock_tile'})">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--blue); background:rgba(59,130,246,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
+              </div>
+              <span class="pill blue">Starter+ • 56 Qs</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">Full PYQ Mock Quiz</div>
+              <div style="font-size:0.78rem; color:var(--muted);">Source-labeled question bank + 10m Sprint timer + live +1.00 / -0.33 scoring.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:#93c5fd;" id="tile-stat-mock">Net Score: 0.00</div>
+          </button>
+
+          <button class="tile" onclick="goTab('descriptive')">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--emerald); background:rgba(16,185,129,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <span class="pill emerald">Complete • 8E + 3P</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">Descriptive English</div>
+              <div style="font-size:0.78rem; color:var(--muted);">45m timer, outline hints, live word-count badges, auto-save &amp; .txt draft export.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:var(--emerald);" id="tile-stat-desc">0 Drafts Started</div>
+          </button>
+
+          <button class="tile" onclick="goTab('interview')">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--crimson); background:rgba(239,68,68,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+              <span class="pill crimson">Complete • 40M</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">GD &amp; Interview Prep</div>
+              <div style="font-size:0.78rem; color:var(--muted);">10 CSG prompts, talking points, 60s pitch timer &amp; confidence tracker.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:#fca5a5;">10 Prompts Ready</div>
+          </button>
+
+          <button class="tile" onclick="goTab('errorlog')">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--crimson); background:rgba(239,68,68,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+              </div>
+              <span class="pill crimson" id="tile-badge-err">0 Saved</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">Error Log &amp; Cheat Sheet</div>
+              <div style="font-size:0.78rem; color:var(--muted);">Auto-synced wrong/bookmarked Qs + Dec 2026 RBI rates &amp; quant formulas.</div>
+            </div>
+            <div class="mono" style="font-size:0.74rem; color:#fca5a5;">Revise mistakes →</div>
+          </button>
+
+          <button class="tile" onclick="goTab('tracker')">
+            <div class="tile-top">
+              <div class="tile-icon" style="color:var(--cyan); background:rgba(0,229,255,0.1);">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </div>
+              <span class="pill cyan" id="tile-badge-trk">0 / 21</span>
+            </div>
+            <div>
+              <div style="font-weight:700; color:#fff;">21-Day Countdown Tracker</div>
+              <div style="font-size:0.78rem; color:var(--muted);">Daily Paper I + Paper II/GA sprint from Dec 28, 2026 to Jan 17, 2027.</div>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="tile-trk-bar" style="width:0%"></div></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- LEARNING PACKAGES (TRANSPARENT, ONE-TIME) -->
+      <div id="plans-section" class="mb-4">
+        <div class="mb-3">
+          <h2 class="section-heading">Simple One-Time Learning Packages</h2>
+          <div class="card-sub">Start free with zero commitment. Paid plans are activated manually via WhatsApp (no auto-debit, no fake online checkout).</div>
+        </div>
+        <div class="grid grid-3">
+          <div class="plan-card">
+            <div>
+              <span class="pill emerald mb-2">Free Access</span>
+              <div class="plan-price">₹0</div>
+              <div class="card-sub mb-3">Immediate access in your browser</div>
+              <ul class="plan-list">
+                <li>✓ Home &amp; Tile Dashboard</li>
+                <li>✓ Section Practice (Reasoning, Quant, English, GA)</li>
+                <li>✓ GA Hub, Dec 2026 RBI updates &amp; RSS fetcher</li>
+                <li>✓ Error Log &amp; Cheat Sheet</li>
+                <li>✓ 21-Day Countdown Tracker</li>
+              </ul>
+            </div>
+            <button class="btn btn-cyan" onclick="goTab('practice'); trackEvent('start_free_preparation',{placement:'plan_free'})">Start Free Preparation</button>
+          </div>
+
+          <div class="plan-card">
+            <div>
+              <span class="pill blue mb-2">Starter • One-Time</span>
+              <div class="plan-price">₹99</div>
+              <div class="card-sub mb-3">Guided practice + WhatsApp support</div>
+              <ul class="plan-list">
+                <li>✓ Everything in Free</li>
+                <li>✓ Full PYQ Mock Quiz (56 source-labeled Qs)</li>
+                <li>✓ 10-minute Sprint timer &amp; -0.33 net scoring</li>
+                <li>✓ JSON backup/restore guidance</li>
+                <li>✓ Direct WhatsApp Q&amp;A support</li>
+              </ul>
+            </div>
+            <a class="btn btn-blue" href="https://wa.me/918826523944?text=Hi%20GradeA%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20the%20Starter%20(%E2%82%B999)%20package." target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click',{placement:'plan_starter', value:99})">Get Starter via WhatsApp</a>
+          </div>
+
+          <div class="plan-card featured">
+            <div>
+              <span class="pill gold mb-2">Complete • One-Time</span>
+              <div class="plan-price">₹199</div>
+              <div class="card-sub mb-3">Full Paper I + Paper II + GD/Interview</div>
+              <ul class="plan-list">
+                <li>✓ Everything in Starter</li>
+                <li>✓ Descriptive English Simulator (8 Essays + 3 Precis)</li>
+                <li>✓ 45m timer, outline hints &amp; .txt export</li>
+                <li>✓ GD &amp; Interview Prep (10 prompts + 60s pitch timer)</li>
+                <li>✓ Priority WhatsApp support (MachineMind)</li>
+              </ul>
+            </div>
+            <a class="btn btn-gold" href="https://wa.me/918826523944?text=Hi%20GradeA%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20the%20Complete%20(%E2%82%B9199)%20package." target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click',{placement:'plan_complete', value:199})">Get Complete via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTACT & SUPPORT STRIP -->
+      <div class="card flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="card-title"><span class="dot emerald"></span>Questions about RBI Grade A Prep or Packages?</div>
+          <div class="card-sub">Chat directly with GradeA Academy support on WhatsApp: <strong>+91 88265 23944</strong></div>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/918826523944?text=Hi%20GradeA%20Academy%2C%20I%20have%20a%20question%20about%20RBI%20Grade%20A%20preparation." target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click',{placement:'home_support'})">
+          Contact on WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 2. SECTION PRACTICE (6 ROOMS)                             -->
+    <!-- ========================================================= -->
+    <section id="tab-practice" class="tab-panel hidden">
+      <div class="card mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <div>
+            <h2 class="card-title"><span class="dot cyan"></span>Section Practice — 6 Interactive Rooms</h2>
+            <div class="card-sub">Source-labeled practice &amp; PYQ questions with +1.00 / -0.33 live scoring.</div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center gap-2" style="background:var(--bg); border:1px solid var(--border); padding:5px 10px; border-radius:10px;">
+              <span class="mono" style="font-size:0.9rem; font-weight:700; color:var(--cyan);" id="sec-timer">45:00</span>
+              <button class="btn btn-sm btn-cyan" id="sec-timer-toggle">Start</button>
+              <button class="btn btn-sm" id="sec-timer-reset">Reset</button>
+            </div>
+            <div id="sec-score-wrap" class="flex items-center gap-2 mono" style="background:var(--bg); border:1px solid var(--border); padding:6px 12px; border-radius:10px; font-size:0.76rem;">
+              <span style="color:var(--emerald);">✓ <span id="sec-ok">0</span></span>
+              <span style="color:var(--crimson);">✗ <span id="sec-bad">0</span></span>
+              <span style="color:#fff; font-weight:700;">Net: <span id="sec-net" style="color:var(--cyan);">0.00</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-6">
+          <button class="room-btn active" data-room="reasoning"><span class="pill cyan mb-2">12 Qs • 45m</span><div style="font-weight:700; font-size:0.82rem;">Reasoning</div></button>
+          <button class="room-btn" data-room="quant"><span class="pill blue mb-2">12 Qs • 45m</span><div style="font-weight:700; font-size:0.82rem;">Quant &amp; DI</div></button>
+          <button class="room-btn" data-room="english"><span class="pill emerald mb-2">10 Qs • 15m</span><div style="font-weight:700; font-size:0.82rem;">English</div></button>
+          <button class="room-btn" data-room="ga"><span class="pill amber mb-2">22+ Qs • 30m</span><div style="font-weight:700; font-size:0.82rem;">General Awareness</div></button>
+          <button class="room-btn" data-room="descriptive"><span class="pill cyan mb-2">8E + 3P • 45m</span><div style="font-weight:700; font-size:0.82rem;">Descriptive</div></button>
+          <button class="room-btn" data-room="gd"><span class="pill crimson mb-2">10 • 40M</span><div style="font-weight:700; font-size:0.82rem;">GD &amp; Interview</div></button>
+        </div>
+      </div>
+
+      <div id="room-mcq-wrap">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="chip-row" id="room-chips"></div>
+          <button class="btn btn-sm btn-crimson" id="btn-reset-room">Reset Room</button>
+        </div>
+        <div class="grid" id="room-mcq-list"></div>
+      </div>
+
+      <div id="room-alt-msg" class="card hidden" style="text-align:center; padding:32px;">
+        <p style="color:#fff; font-weight:700; margin-bottom:6px;" id="room-alt-title">Open Full Workspace</p>
+        <p style="color:var(--muted); font-size:0.82rem; margin-bottom:14px;">Launch the dedicated full-screen workspace for timers, selectors, and auto-saving.</p>
+        <button class="btn btn-cyan" id="room-alt-btn">Launch Workspace →</button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. GA HUB & LIVE UPDATES                                  -->
+    <!-- ========================================================= -->
+    <section id="tab-ga" class="tab-panel hidden">
+      <div class="card mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="card-title"><span class="dot cyan"></span>Live RSS-to-JSON Current Affairs Fetcher</h2>
+            <div class="card-sub">Via <span class="mono" style="color:var(--cyan);">api.rss2json.com</span> • RBI Press Releases, Economic Times, LiveMint</div>
+          </div>
+          <span class="pill" id="rss-status">Status: Ready</span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <select id="rss-url" style="flex:1; min-width:220px;" aria-label="Select RSS feed">
+            <option value="https://www.rbi.org.in/pressreleases_rss.xml">RBI Press Releases (Official)</option>
+            <option value="https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms">Economic Times — Economy</option>
+            <option value="https://www.livemint.com/rss/economy">LiveMint — Economy &amp; Policy</option>
+          </select>
+          <button class="btn btn-cyan" id="btn-fetch-rss">Fetch Live Feed</button>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="card-title"><span class="dot emerald"></span>December 2026 Verified Updates</h2>
+          <span class="pill" id="ca-count">0 items</span>
+        </div>
+        <div class="grid grid-3" id="ca-list"></div>
+      </div>
+
+      <div class="grid grid-2 mb-4">
+        <div class="card">
+          <div class="flex items-center justify-between mb-3">
+            <div class="card-title">Manual Quick-Add</div>
+            <div class="flex gap-1">
+              <button class="btn btn-sm btn-cyan" id="mode-note">Note</button>
+              <button class="btn btn-sm" id="mode-mcq">MCQ</button>
+            </div>
+          </div>
+          <form id="form-note" class="flex flex-col gap-2">
+            <div class="grid grid-2" style="gap:8px;">
+              <input id="n-date" placeholder="YYYY-MM-DD" required />
+              <input id="n-topic" placeholder="Topic (e.g. Banking &amp; RBI)" required />
+            </div>
+            <input id="n-title" placeholder="Update Headline" required />
+            <textarea id="n-summary" rows="2" placeholder="Concise exam summary..." required></textarea>
+            <button type="submit" class="btn btn-blue">+ Save Dated Note</button>
+          </form>
+          <form id="form-mcq" class="hidden flex flex-col gap-2">
+            <div class="grid grid-2" style="gap:8px;">
+              <select id="m-topic">
+                <option>Banking &amp; RBI Policy</option>
+                <option>Economy &amp; Budget</option>
+                <option>Government Schemes &amp; Indices</option>
+                <option>SEBI &amp; Financial Markets</option>
+                <option>International Organisations</option>
+                <option>Current Affairs Dec 2026</option>
+              </select>
+              <input id="m-source" placeholder="Source (e.g. RBI Bulletin, Dec 2026)" required />
+            </div>
+            <textarea id="m-q" rows="2" placeholder="Question text..." required></textarea>
+            <div class="grid grid-2" style="gap:8px;">
+              <input id="m-o0" placeholder="Option A" required />
+              <input id="m-o1" placeholder="Option B" required />
+              <input id="m-o2" placeholder="Option C" required />
+              <input id="m-o3" placeholder="Option D" required />
+            </div>
+            <div class="grid grid-2" style="gap:8px;">
+              <select id="m-ans"><option value="0">Answer: A</option><option value="1">Answer: B</option><option value="2">Answer: C</option><option value="3">Answer: D</option></select>
+              <input id="m-exp" placeholder="Explanation" required />
+            </div>
+            <button type="submit" class="btn btn-cyan">+ Save GA MCQ</button>
+          </form>
+        </div>
+
+        <div class="card flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <div class="card-title">JSON Batch Import</div>
+            <button class="btn btn-sm btn-amber" id="btn-sample-json">Load Sample</button>
+          </div>
+          <textarea id="ga-json-box" rows="7" class="mono" style="font-size:0.75rem;" placeholder='{ "updates": [], "mcqs": [] }'></textarea>
+          <button class="btn btn-cyan" id="btn-merge-json">Merge into Local Bank</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+        <h2 class="card-title"><span class="dot blue"></span>Topic-Wise GA Question Bank</h2>
+        <span class="pill" id="ga-bank-count">0 Qs</span>
+      </div>
+      <div class="chip-row mb-3" id="ga-topic-chips"></div>
+      <div class="grid" id="ga-bank-list"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. FULL PYQ MOCK QUIZ                                     -->
+    <!-- ========================================================= -->
+    <section id="tab-mock" class="tab-panel hidden">
+      <div class="card mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="chip-row" id="mock-chips"></div>
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="flex items-center gap-2" style="background:var(--bg); border:1px solid var(--border); padding:5px 10px; border-radius:10px;">
+            <span class="mono" id="sprint-clock" style="font-size:0.86rem; font-weight:700; color:var(--blue);">10:00</span>
+            <button class="btn btn-sm btn-blue" id="btn-sprint">10m Sprint</button>
+          </div>
+          <div class="flex items-center gap-2 mono" style="background:var(--bg); border:1px solid var(--border); padding:6px 11px; border-radius:10px; font-size:0.76rem;">
+            <span style="color:var(--emerald);">✓ <span id="mock-ok">0</span></span>
+            <span style="color:var(--crimson);">✗ <span id="mock-bad">0</span></span>
+            <span style="color:#fff; font-weight:700;">Net: <span id="mock-net" style="color:var(--cyan);">0.00</span></span>
+          </div>
+          <button class="btn btn-sm btn-crimson" id="btn-reset-mock">Reset</button>
+        </div>
+      </div>
+      <div class="grid" id="mock-list"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. DESCRIPTIVE ENGLISH SIMULATOR (8 ESSAYS + 3 PRECIS)    -->
+    <!-- ========================================================= -->
+    <section id="tab-descriptive" class="tab-panel hidden">
+      <div class="card mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="card-title"><span class="dot emerald"></span>Descriptive English Simulator (Paper II — 30 Marks)</h2>
+          <div class="card-sub" id="desc-save-msg">8 Short Essays + 3 Precis passages • Auto-saves per topic in localStorage.</div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="mono" id="desc-clock" style="font-size:1.15rem; font-weight:800; color:var(--cyan); background:var(--bg); border:1px solid var(--border); padding:6px 13px; border-radius:10px;">45:00</span>
+          <button class="btn btn-cyan" id="desc-toggle">Start 45m</button>
+          <button class="btn" id="desc-reset">Reset</button>
+          <button class="btn btn-emerald" id="desc-export">Export Drafts (.txt)</button>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="pill blue">Short Essay Selector (8 High-Yield Topics • 200–250w)</span>
+          <span class="pill" id="wc-essay">0 words</span>
+        </div>
+        <select id="essay-select" class="mb-2" aria-label="Select Essay Topic"></select>
+        <div id="essay-outline" style="background:var(--bg); border:1px solid var(--border); padding:10px 12px; border-radius:10px; font-size:0.78rem; color:var(--muted); margin-bottom:10px;"></div>
+        <textarea id="essay-textarea" rows="8" placeholder="Draft your selected essay here (auto-saves per topic)..."></textarea>
+      </div>
+
+      <div class="card">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="pill cyan">Precis Writing Selector (3 Passages • Target 85–95w)</span>
+          <span class="pill" id="wc-precis">0 words</span>
+        </div>
+        <select id="precis-select" class="mb-2" aria-label="Select Precis Passage"></select>
+        <div id="precis-passage" style="background:var(--bg); border:1px solid var(--border); padding:12px; border-radius:10px; font-size:0.8rem; color:var(--muted); margin-bottom:10px; line-height:1.6;"></div>
+        <textarea id="precis-textarea" rows="6" placeholder="Title: ...&#10;&#10;Write your 85–95 word precis here in your own words..."></textarea>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. GD & INTERVIEW PREP (40 MARKS)                         -->
+    <!-- ========================================================= -->
+    <section id="tab-interview" class="tab-panel hidden">
+      <div class="card mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="card-title"><span class="dot crimson"></span>GD &amp; Interview Prep (Group Activity 20M + Interview 20M)</h2>
+          <div class="card-sub">10 high-probability prompts with structured talking points, 60s pitch timer &amp; confidence tracker.</div>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="mono" id="gd-clock" style="font-size:1.15rem; font-weight:800; color:var(--gold); background:var(--bg); border:1px solid var(--border); padding:6px 12px; border-radius:10px;">60s</span>
+          <button class="btn btn-amber" id="gd-toggle">Start 60s Pitch</button>
+          <button class="btn" id="gd-reset">Reset</button>
+        </div>
+      </div>
+      <div class="grid grid-2" id="gd-list"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. ERROR LOG & CHEAT SHEET                                -->
+    <!-- ========================================================= -->
+    <section id="tab-errorlog" class="tab-panel hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div>
+          <h2 class="card-title"><span class="dot crimson"></span>Synced Error Log</h2>
+          <div class="card-sub">All wrong &amp; bookmarked questions with their Exam/Year source badge.</div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <div id="err-chips" class="chip-row"></div>
+          <button class="btn btn-sm btn-crimson" id="btn-clear-err">Clear All</button>
+        </div>
+      </div>
+      <div class="grid mb-4" id="err-list"></div>
+
+      <h2 class="card-title mb-3"><span class="dot cyan"></span>High-Density Cheat Sheet</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="pill cyan mb-2">Dec 2026 RBI Policy Rates</div>
+          <div class="mono" style="font-size:0.78rem; line-height:1.9; color:#cbd5e1;">
+            Repo Rate: <strong style="color:var(--cyan);">6.00%</strong> (+50 bps, Dec 4)<br/>
+            SDF (Floor): <strong style="color:#fff;">5.75%</strong><br/>
+            MSF / Bank Rate (Ceiling): <strong style="color:#fff;">6.25%</strong><br/>
+            FY27 GDP Forecast: <strong style="color:var(--emerald);">7.5%</strong><br/>
+            FY27 CPI Forecast: <strong style="color:var(--gold);">5.3%</strong>
+          </div>
+        </div>
+        <div class="card">
+          <div class="pill emerald mb-2">Basel III &amp; PSL Norms</div>
+          <div style="font-size:0.78rem; line-height:1.85; color:#cbd5e1;">
+            Basel III Min CRAR: <strong>9%</strong> + CCB <strong>2.5%</strong> = <strong>11.5%</strong><br/>
+            Domestic PSL Target: <strong>40%</strong> of ANBC/CEOBE<br/>
+            Agriculture: <strong>18%</strong> (SMF: <strong>10%</strong>)<br/>
+            Micro Enterprises: <strong>7.5%</strong> • Weaker Sec: <strong>12%</strong><br/>
+            DICGC Insurance: <strong>₹5 Lakh</strong> / depositor
+          </div>
+        </div>
+        <div class="card">
+          <div class="pill blue mb-2">Quant Shortcut Formulas</div>
+          <div class="mono" style="font-size:0.76rem; line-height:1.85; color:#cbd5e1;">
+            CI−SI (2y) = P(R/100)²<br/>
+            CI−SI (3y) = P(R/100)²(3 + R/100)<br/>
+            Avg Speed = 2xy/(x+y)<br/>
+            Boat = (D+U)/2 • Stream = (D−U)/2<br/>
+            1/6=16.67% • 1/7=14.28% • 1/8=12.5%
+          </div>
+        </div>
+        <div class="card">
+          <div class="pill amber mb-2">Reasoning Quick Rules</div>
+          <div style="font-size:0.78rem; line-height:1.8; color:#cbd5e1;">
+            • "Only a few A are B" = Some A are B + Some A are NOT B<br/>
+            • "Either-Or" needs same subjects, complementary pair, both individually false<br/>
+            • Inequalities: Strict (&gt; or &lt;) always overrides ≥ or ≤
+          </div>
+        </div>
+        <div class="card">
+          <div class="pill crimson mb-2">Descriptive Scoring Rubric</div>
+          <div style="font-size:0.78rem; line-height:1.8; color:#cbd5e1;">
+            • <strong>Essay (200–250w):</strong> Intro (35w) + Data/Args (150w) + Way Forward (40w)<br/>
+            • <strong>Precis (85–95w):</strong> Crisp title + 1/3rd length + own words<br/>
+            • Zero fluff, cite RBI/macro facts
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 8. 21-DAY COUNTDOWN TRACKER                               -->
+    <!-- ========================================================= -->
+    <section id="tab-tracker" class="tab-panel hidden">
+      <div class="card mb-3 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="card-title"><span class="dot cyan"></span>21-Day Countdown Tracker (Dec 28, 2026 → Jan 17, 2027)</h2>
+          <div class="card-sub">Daily Paper I + Paper II/GA sprint targets saved in localStorage.</div>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="mono" style="font-size:1.15rem; font-weight:800; color:var(--cyan);"><span id="trk-done">0</span> / 21</span>
+          <button class="btn btn-sm btn-crimson" id="btn-reset-trk">Reset</button>
+        </div>
+      </div>
+      <div class="progress-track mb-4"><div class="progress-fill" id="trk-bar" style="width:0%"></div></div>
+      <div class="grid grid-3" id="trk-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- STICKY MOBILE CTA BAR -->
+  <div class="mobile-sticky-cta" aria-label="Quick Mobile Actions">
+    <button class="btn btn-cyan" style="flex:1; padding:10px 8px; font-size:0.78rem;" onclick="goTab('practice'); trackEvent('start_free_preparation',{placement:'mobile_sticky'})">
+      Start Free Prep
+    </button>
+    <a class="btn btn-wa" style="padding:10px 12px; font-size:0.78rem;" href="https://wa.me/918826523944?text=Hi%20GradeA%20Academy%2C%20I%20want%20to%20start%20RBI%20Grade%20A%20preparation." target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click',{placement:'mobile_sticky'})">
+      WhatsApp
+    </a>
+  </div>
+
+  <footer>
+    <strong>GradeA Academy</strong> — An education initiative by <strong>MachineMind</strong><br/>
+    <span style="font-size:0.72rem; color:#64748b;">WhatsApp Support: <a href="https://wa.me/918826523944" target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click',{placement:'footer'})">+91 88265 23944</a> • Note: Not officially affiliated with RBI. Verify official notifications on rbi.org.in.</span>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================
+         GA4 / GTM DATA LAYER HELPER (No hardcoded ID, no double-count)
+         ===================================================== */
+      window.dataLayer = window.dataLayer || [];
+      const _firedOnce = new Set();
+      window.trackEvent = function (name, params) {
+        try {
+          if (name === "page_view" && _firedOnce.has("page_view")) return;
+          if (name === "page_view") _firedOnce.add("page_view");
+          const payload = Object.assign({ event: name, page_location: window.location.href }, params || {});
+          window.dataLayer.push(payload);
+          if (typeof window.gtag === "function") {
+            window.gtag("event", name, params || {});
+          }
+        } catch (err) {
+          /* Fail silently if analytics blocked */
+        }
+      };
+
+      /* =====================================================
+         1. QUESTION BANK (56 QUESTIONS WITH EXACT SOURCE TAGS)
+         ===================================================== */
+      const REASONING_QS = [
+        { id: "r1", section: "Reasoning", subtopic: "Syllogism", source: "RBI Grade B Phase 1, 2024", question: "Statements: Only a few Banks are NBFCs. All NBFCs are FinTechs. No FinTech is a PSU.<br>I. Some Banks are not NBFCs. II. No NBFC is a PSU.", options: ["Only I follows", "Only II follows", "Both I & II follow", "Neither follows"], answer: 2, explanation: "'Only a few' confirms Some + Some Not (I holds). All NBFCs lie inside FinTechs which never intersect PSUs (II holds)." },
+        { id: "r2", section: "Reasoning", subtopic: "Seating", source: "SBI PO Mains, 2024", question: "Six officers sit facing North. P is 2nd left of Q. R sits at extreme left next to S. T is immediate right of Q. Who sits at extreme right?", options: ["P", "Q", "T", "U"], answer: 2, explanation: "Exact linear order: R, S, P, U, Q, T → T occupies the extreme right seat." },
+        { id: "r3", section: "Reasoning", subtopic: "Blood Relations", source: "NABARD Grade A, 2024", question: "A is the father of B, who is the sister of C. D is the mother of C. E is the brother of D. How is E related to A?", options: ["Brother", "Brother-in-law", "Uncle", "Cousin"], answer: 1, explanation: "A and D are husband and wife. E is D's brother, making E the brother-in-law of A." },
+        { id: "r4", section: "Reasoning", subtopic: "Coding-Decoding", source: "SIDBI Grade A, 2023", question: "In a code, 'BANK' is written as 'CBOL' and 'LOAN' as 'MPBO'. How is 'REPO' coded?", options: ["SFQP", "SFQO", "QDON", "TGRP"], answer: 0, explanation: "Each letter shifts +1 forward: R→S, E→F, P→Q, O→P." },
+        { id: "r5", section: "Reasoning", subtopic: "Inequality", source: "RBI Grade B Phase 1, 2023", question: "Statement: A ≥ B > C = D ≤ E < F.<br>I. A > D &nbsp;&nbsp; II. C < F.", options: ["Only I true", "Only II true", "Both I & II true", "Neither true"], answer: 2, explanation: "Strict '>' holds from A to D; strict '<' holds from C to F." },
+        { id: "r6", section: "Reasoning", subtopic: "Direction Sense", source: "IBPS PO Mains, 2023", question: "An officer walks 10 km North, turns right and walks 6 km, then turns right again and walks 10 km. How far and in which direction is he from the start?", options: ["6 km East", "6 km West", "10 km North", "16 km East"], answer: 0, explanation: "The North and South 10 km legs cancel out, leaving 6 km East of the starting point." },
+        { id: "r7", section: "Reasoning", subtopic: "Input-Output", source: "SBI PO Mains, 2024", question: "A machine places the smallest word left and largest number right in each step. Input: '24 bank 90 audit'. What is Step 1?", options: ["audit 24 bank 90", "90 bank 24 audit", "bank 24 audit 90", "audit 90 24 bank"], answer: 0, explanation: "'audit' moves to the leftmost position; remaining elements retain relative order." },
+        { id: "r8", section: "Reasoning", subtopic: "Data Sufficiency", source: "RBI Grade B Phase 1, 2024", question: "Who is the tallest among X, Y, Z?<br>I. X is taller than Y. II. Z is shorter than Y.", options: ["Only I sufficient", "Only II sufficient", "Both I & II together", "Neither sufficient"], answer: 2, explanation: "Combining I & II yields X > Y > Z, identifying X as tallest." },
+        { id: "r9", section: "Reasoning", subtopic: "Statement-Assumption", source: "RBI Grade B Phase 1, 2023", question: "Statement: 'RBI increased risk weights on unsecured loans to curb rapid retail credit growth.' Which is a valid assumption?", options: ["Banks will shut retail branches", "Higher risk weights raise capital cost and moderate lending", "Unsecured loans are now illegal", "Corporate loans never default"], answer: 1, explanation: "Higher risk weights require more capital allocation, naturally moderating aggressive lending." },
+        { id: "r10", section: "Reasoning", subtopic: "Syllogism", source: "NABARD Grade A, 2023", question: "All Bonds are Securities. No Security is Cash.<br>I. No Bond is Cash. II. Some Securities are Bonds.", options: ["Only I follows", "Only II follows", "Both I & II follow", "Neither follows"], answer: 2, explanation: "Both I (no overlap with Cash) and II (reverse of All Bonds are Securities) strictly follow." },
+        { id: "r11", section: "Reasoning", subtopic: "Coding-Decoding", source: "IBPS PO Mains, 2023", question: "If '134' = 'good and tasty', '478' = 'see good pictures', '729' = 'pictures are faint', which digit means 'good'?", options: ["1", "3", "4", "7"], answer: 2, explanation: "Only '4' and 'good' are common between statements 1 and 2." },
+        { id: "r12", section: "Reasoning", subtopic: "Seating", source: "SIDBI Grade A, 2023", question: "In a circular table facing center (6 people), A is opposite D, B is immediate left of A, and C is immediate right of D. Who is opposite B?", options: ["C", "E", "F", "D"], answer: 0, explanation: "B (left of A) sits directly opposite C (right of D)." }
+      ];
+
+      const QUANT_QS = [
+        { id: "q1", section: "Quant & DI", subtopic: "Profit & Loss", source: "RBI Grade B Phase 1, 2024", question: "A trader marks goods 25% above cost and gives a 10% discount. What is the net profit percentage?", options: ["10%", "12.5%", "15%", "17.5%"], answer: 1, explanation: "Successive %: 25 - 10 - (250/100) = 12.5% profit." },
+        { id: "q2", section: "Quant & DI", subtopic: "Compound Interest", source: "NABARD Grade A, 2024", question: "Difference between CI and SI on a sum at 10% p.a. for 2 years is ₹450. Find the principal.", options: ["₹40,000", "₹45,000", "₹50,000", "₹35,000"], answer: 1, explanation: "CI - SI = P(R/100)² ⇒ 450 = P × 0.01 ⇒ P = ₹45,000." },
+        { id: "q3", section: "Quant & DI", subtopic: "Time & Work", source: "SIDBI Grade A, 2023", question: "A finishes a task in 12 days and B in 18 days. Working together, how long do they take?", options: ["6.5 days", "7.2 days", "8.0 days", "9.0 days"], answer: 1, explanation: "(12 × 18) / (12 + 18) = 216 / 30 = 7.2 days." },
+        { id: "q4", section: "Quant & DI", subtopic: "Speed & Boats", source: "SBI PO Mains, 2024", question: "A boat travels 48 km downstream in 6 hrs and 40 km upstream in 8 hrs. Speed of boat in still water?", options: ["6 km/h", "6.5 km/h", "7 km/h", "5.5 km/h"], answer: 1, explanation: "D = 8 km/h, U = 5 km/h ⇒ Boat = (8+5)/2 = 6.5 km/h." },
+        { id: "q5", section: "Quant & DI", subtopic: "Mixture & Alligation", source: "IBPS PO Mains, 2023", question: "In what ratio must tea at ₹60/kg be mixed with tea at ₹80/kg so the mixture costs ₹68/kg?", options: ["3:2", "2:3", "4:3", "3:4"], answer: 0, explanation: "Alligation: (80-68):(68-60) = 12:8 = 3:2." },
+        { id: "q6", section: "Quant & DI", subtopic: "Ratios & Ages", source: "NABARD Grade A, 2023", question: "Ratio of present ages of A and B is 3:5. After 6 years, it becomes 2:3. Find A's present age.", options: ["12 yrs", "15 yrs", "18 yrs", "24 yrs"], answer: 2, explanation: "(3x+6)/(5x+6) = 2/3 ⇒ 9x+18 = 10x+12 ⇒ x=6 ⇒ A = 18 yrs." },
+        { id: "q7", section: "Quant & DI", subtopic: "Number Series", source: "RBI Grade B Phase 1, 2023", question: "Find the missing number: 12, 13, 28, 87, 352, ?", options: ["1765", "1755", "1690", "1815"], answer: 0, explanation: "Pattern: ×1+1, ×2+2, ×3+3, ×4+4, ×5+5 ⇒ 352×5+5 = 1765." },
+        { id: "q8", section: "Quant & DI", subtopic: "Quadratic Equations", source: "SBI PO Mains, 2024", question: "I. x² - 9x + 20 = 0 &nbsp; II. y² - 11y + 30 = 0.", options: ["x > y", "x ≥ y", "x < y", "x ≤ y"], answer: 3, explanation: "x = 4, 5 and y = 5, 6 ⇒ x ≤ y." },
+        { id: "q9", section: "Quant & DI", subtopic: "Data Interpretation", source: "RBI Grade B Phase 1, 2024", question: "A branch has 600 accounts (Savings:Current = 7:5). 20% Savings and 40% Current are dormant. Active accounts?", options: ["410", "420", "430", "440"], answer: 2, explanation: "Active = 80% of 350 (280) + 60% of 250 (150) = 430." },
+        { id: "q10", section: "Quant & DI", subtopic: "Speed & Boats", source: "IBPS PO Mains, 2023", question: "A car travels A to B at 40 km/h and returns at 60 km/h. Find the average speed.", options: ["48 km/h", "50 km/h", "45 km/h", "52 km/h"], answer: 0, explanation: "2xy/(x+y) = (2×40×60)/100 = 48 km/h." },
+        { id: "q11", section: "Quant & DI", subtopic: "Time & Work", source: "NABARD Grade A, 2024", question: "Pipes A & B fill a tank in 15h and 20h; C empties in 30h. Time taken when all three are open?", options: ["10 hrs", "12 hrs", "14 hrs", "15 hrs"], answer: 1, explanation: "LCM=60. Net rate = 4+3−2 = 5 units/hr ⇒ 12 hrs." },
+        { id: "q12", section: "Quant & DI", subtopic: "Number Series", source: "SIDBI Grade A, 2023", question: "Find the missing term: 5, 11, 24, 51, 106, ?", options: ["215", "217", "219", "221"], answer: 1, explanation: "Pattern: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5 ⇒ 106×2+5 = 217." }
+      ];
+
+      const ENGLISH_QS = [
+        { id: "e1", section: "English", subtopic: "Error Spotting", source: "RBI Grade B Phase 1, 2024", question: "'Neither the central bank (A) / nor commercial lenders (B) / has agreed to cut (C) / the policy rate. (D)'", options: ["Part A", "Part B", "Part C", "Part D"], answer: 2, explanation: "Verb agrees with nearest plural subject 'commercial lenders' → 'have agreed'." },
+        { id: "e2", section: "English", subtopic: "Fill in the Blanks", source: "NABARD Grade A, 2024", question: "The committee recommended ______ oversight of microfinance institutions to prevent over-lending.", options: ["lax", "stringent", "nominal", "sporadic"], answer: 1, explanation: "'Stringent' means strict and rigorous—appropriate for regulatory oversight." },
+        { id: "e3", section: "English", subtopic: "Para-jumbles", source: "SBI PO Mains, 2024", question: "Arrange: (P) digital public infrastructure (Q) India leads in (R) a global shift toward (S) financial inclusion.", options: ["QRPS", "QPRS", "RQPS", "PSQR"], answer: 0, explanation: "QRPS forms a coherent, grammatically sound sentence." },
+        { id: "e4", section: "English", subtopic: "Vocabulary", source: "SIDBI Grade A, 2023", question: "Choose the synonym of 'PRUDENT':", options: ["Reckless", "Judicious", "Hasty", "Ambiguous"], answer: 1, explanation: "'Prudent' means wise and careful; 'Judicious' is its closest synonym." },
+        { id: "e5", section: "English", subtopic: "Vocabulary", source: "IBPS PO Mains, 2023", question: "Choose the antonym of 'MITIGATE':", options: ["Alleviate", "Aggravate", "Soften", "Lessen"], answer: 1, explanation: "'Mitigate' means to lessen; 'Aggravate' means to worsen." },
+        { id: "e6", section: "English", subtopic: "Phrase Replacement", source: "RBI Grade B Phase 1, 2023", question: "Replace the bracketed part: 'Despite (of the fact) that inflation fell, growth remained resilient.'", options: ["of the fact", "the fact", "in spite", "No correction"], answer: 1, explanation: "'Despite' is never followed by 'of'; use 'despite the fact'." },
+        { id: "e7", section: "English", subtopic: "RC Inference", source: "RBI Grade B Phase 1, 2024", question: "Mini RC: 'Core inflation excludes volatile food and fuel items to expose durable price pressures.' Best inference?", options: ["Food never impacts CPI", "Core tracks persistent inflation", "Fuel is excluded from GDP", "Core equals Headline"], answer: 1, explanation: "Stripping volatile items reveals underlying, persistent price trends." },
+        { id: "e8", section: "English", subtopic: "Error Spotting", source: "NABARD Grade A, 2023", question: "'Each of the regional banks (A) / have submitted (B) / their quarterly compliance (C) / report on time. (D)'", options: ["Part A", "Part B", "Part C", "Part D"], answer: 1, explanation: "'Each' is singular → requires 'has submitted'." },
+        { id: "e9", section: "English", subtopic: "Fill in the Blanks", source: "SBI PO Mains, 2024", question: "Rapid digital adoption must be paired with ______ cybersecurity safeguards.", options: ["fragile", "robust", "obsolete", "negligible"], answer: 1, explanation: "'Robust' means strong and resilient." },
+        { id: "e10", section: "English", subtopic: "Vocabulary", source: "SIDBI Grade A, 2023", question: "Meaning of the idiom 'to weather the storm':", options: ["To predict rain", "To survive a difficult period", "To avoid travel", "To increase risk"], answer: 1, explanation: "It means to successfully endure a crisis or hardship." }
+      ];
+
+      const DEFAULT_GA_MCQS = [
+        { id: "g1", section: "GA", topic: "Banking & RBI Policy", source: "RBI MPC Update, Dec 2026", question: "Following the December 4, 2026 MPC decision (+50 bps hike), what is the Repo Rate?", options: ["5.50%", "5.75%", "6.00%", "6.25%"], answer: 2, explanation: "MPC raised the Repo Rate by 50 bps to 6.00%." },
+        { id: "g2", section: "GA", topic: "Banking & RBI Policy", source: "RBI MPC Update, Dec 2026", question: "What is the Standing Deposit Facility (SDF) rate after the Dec 2026 policy?", options: ["5.50%", "5.75%", "6.00%", "6.25%"], answer: 1, explanation: "SDF sits 25 bps below the Repo Rate at 5.75%." },
+        { id: "g3", section: "GA", topic: "Banking & RBI Policy", source: "RBI MPC Update, Dec 2026", question: "What is the MSF / Bank Rate ceiling in the Dec 2026 LAF corridor?", options: ["5.75%", "6.00%", "6.25%", "6.50%"], answer: 2, explanation: "MSF and Bank Rate stand 25 bps above Repo at 6.25%." },
+        { id: "g4", section: "GA", topic: "Banking & RBI Policy", source: "RBI Grade B Phase 1, 2024", question: "The Monetary Policy Committee (MPC) is constituted under which section of the RBI Act, 1934?", options: ["Section 17", "Section 22", "Section 45ZB", "Section 42(1)"], answer: 2, explanation: "Section 45ZB constitutes the 6-member MPC." },
+        { id: "g5", section: "GA", topic: "Economy & Budget", source: "RBI MPC Update, Dec 2026", question: "In December 2026, RBI projected India's FY27 real GDP growth at:", options: ["7.1%", "7.2%", "7.5%", "7.9%"], answer: 2, explanation: "FY27 GDP forecast was revised upward to 7.5%." },
+        { id: "g6", section: "GA", topic: "Economy & Budget", source: "RBI MPC Update, Dec 2026", question: "What is the FY27 CPI headline inflation projection set by MPC in Dec 2026?", options: ["4.5%", "4.8%", "5.3%", "5.8%"], answer: 2, explanation: "FY27 CPI inflation projection is 5.3%." },
+        { id: "g7", section: "GA", topic: "Economy & Budget", source: "RBI Bulletin, Dec 2026", question: "The December 2026 RBI Bulletin includes a review of government finances for:", options: ["H1 FY26", "H2 FY26", "H1 FY27", "FY25"], answer: 2, explanation: "It covers H1 FY27 government finances and Ombudsman complaint typologies." },
+        { id: "g8", section: "GA", topic: "Government Schemes & Indices", source: "NABARD Grade A, 2024", question: "Priority Sector Lending (PSL) target for domestic commercial banks is:", options: ["32%", "36%", "40%", "45%"], answer: 2, explanation: "40% of ANBC or CEOBE." },
+        { id: "g9", section: "GA", topic: "Government Schemes & Indices", source: "NABARD Grade A, 2024", question: "Sub-target for Agriculture under domestic PSL norms is:", options: ["10%", "12%", "15%", "18%"], answer: 3, explanation: "Agriculture carries an 18% PSL sub-target." },
+        { id: "g10", section: "GA", topic: "Government Schemes & Indices", source: "SIDBI Grade A, 2023", question: "Maximum deposit insurance coverage provided by DICGC per depositor per bank is:", options: ["₹1 Lakh", "₹2 Lakh", "₹5 Lakh", "₹10 Lakh"], answer: 2, explanation: "DICGC covers up to ₹5 Lakh (principal + interest)." },
+        { id: "g11", section: "GA", topic: "Government Schemes & Indices", source: "NABARD Grade A, 2023", question: "Which pillar of the JAM trinity facilitates direct biometric identity verification?", options: ["Jan Dhan", "Aadhaar", "Mobile", "UPI"], answer: 1, explanation: "Aadhaar provides unique biometric identification." },
+        { id: "g12", section: "GA", topic: "SEBI & Financial Markets", source: "RBI Grade B Phase 1, 2024", question: "Under Basel III norms in India, minimum CRAR including Capital Conservation Buffer (CCB) is:", options: ["9.0%", "10.5%", "11.5%", "12.0%"], answer: 2, explanation: "9% minimum CRAR + 2.5% CCB = 11.5%." },
+        { id: "g13", section: "GA", topic: "SEBI & Financial Markets", source: "RBI Grade B Phase 1, 2023", question: "Which RBI-regulated framework enables consent-based sharing of financial data?", options: ["Account Aggregator", "CERSAI", "RTGS Core", "ECGC"], answer: 0, explanation: "Account Aggregator (NBFC-AA)." },
+        { id: "g14", section: "GA", topic: "SEBI & Financial Markets", source: "SBI PO Mains, 2024", question: "T+1 settlement cycle in Indian equities indicates settlement happens:", options: ["Trade + 1 business day", "Same day", "Trade + 2 days", "Weekly"], answer: 0, explanation: "Funds and shares settle one business day after trade execution." },
+        { id: "g15", section: "GA", topic: "SEBI & Financial Markets", source: "IBPS PO Mains, 2023", question: "Sovereign Green Bonds (SGrBs) are issued to finance:", options: ["Defence imports", "Public low-carbon infrastructure", "Farm loan waivers", "Commercial real estate"], answer: 1, explanation: "Proceeds fund environmentally sustainable public sector projects." },
+        { id: "g16", section: "GA", topic: "International Organisations", source: "RBI Grade B Phase 1, 2023", question: "Where is the headquarters of the Bank for International Settlements (BIS)?", options: ["Geneva", "Basel", "London", "Washington D.C."], answer: 1, explanation: "BIS is headquartered in Basel, Switzerland." },
+        { id: "g17", section: "GA", topic: "International Organisations", source: "NABARD Grade A, 2023", question: "Which institution publishes the Global Financial Stability Report (GFSR)?", options: ["World Bank", "IMF", "WTO", "OECD"], answer: 1, explanation: "The International Monetary Fund (IMF) publishes the GFSR." },
+        { id: "g18", section: "GA", topic: "International Organisations", source: "SIDBI Grade A, 2023", question: "Special Drawing Rights (SDRs) are international reserve assets created by:", options: ["BIS", "IMF", "ADB", "ECB"], answer: 1, explanation: "Created by the IMF in 1969." },
+        { id: "g19", section: "GA", topic: "Current Affairs Dec 2026", source: "RBI Circular, Dec 2026", question: "How frequently do credit bureaus receive lender updates under the Dec 2026 framework?", options: ["Once monthly", "Twice monthly", "Four times monthly", "Annually"], answer: 2, explanation: "Credit bureaus receive lender updates 4 times per month." },
+        { id: "g20", section: "GA", topic: "Current Affairs Dec 2026", source: "RBI Circular, Dec 2026", question: "RBI rules taking effect in January 2027 bar banks from:", options: ["Using UPI", "Linking loans to insurance/investments", "Issuing KFS", "Reporting to bureaus"], answer: 1, explanation: "Rules curb mis-selling by restricting forced bundling of loans with insurance/investments." },
+        { id: "g21", section: "GA", topic: "Current Affairs Dec 2026", source: "RBI Bulletin, Dec 2026", question: "The RBI Ombudsman Scheme complaint typologies are analysed in which publication?", options: ["RBI Bulletin Dec 2026", "Union Budget", "CPI Release", "IIP Note"], answer: 0, explanation: "Published in the December 2026 RBI Bulletin." },
+        { id: "g22", section: "GA", topic: "Banking & RBI Policy", source: "RBI Grade B Phase 1, 2023", question: "RBI was established in 1935 on the recommendation of which commission?", options: ["Hilton Young Commission", "Narasimham Committee", "Kelkar Committee", "Urjit Patel Committee"], answer: 0, explanation: "The Royal Commission on Indian Currency and Finance (Hilton Young Commission)." }
+      ];
+
+      const DEFAULT_CA = [
+        { id: "ca1", date: "2026-12-28", topic: "Current Affairs Dec 2026", title: "Credit bureaus receive lender updates 4x/month & Jan 2027 mis-selling rules", summary: "Higher-frequency credit reporting takes shape; January 2027 guardrails bar banks from linking loans to insurance or investments." },
+        { id: "ca2", date: "2026-12-24", topic: "RBI Bulletin, Dec 2026", title: "RBI Bulletin – December 2026 released", summary: "Covers State of the Economy, H1 FY27 Government Finances review, and RBI Ombudsman complaint typologies." },
+        { id: "ca3", date: "2026-12-04", topic: "RBI MPC Update, Dec 2026", title: "MPC hiked Repo Rate by 50 bps to 6.00%", summary: "SDF stands at 5.75% and MSF/Bank Rate at 6.25%. FY27 GDP projection at 7.5%, CPI at 5.3%." }
+      ];
+
+      const ESSAYS = [
+        { id: "es1", title: "1. Central Bank Digital Currency (CBDC / e-Rupee) & Financial Inclusion", outline: "Intro: Sovereign digital tender vs UPI • Body: Offline access, programmable DBT, lower cash-handling cost • Challenges: Privacy, bank disintermediation • Way Forward: Phased pilots & literacy." },
+        { id: "es2", title: "2. Impact of Climate Change on Indian Agriculture & Inflation", outline: "Intro: Extreme weather & food CPI volatility • Body: Supply shocks, monsoon dependency, rural incomes • Policy: Crop insurance, resilient seeds, cold chains • Way Forward: Climate-smart agri finance." },
+        { id: "es3", title: "3. Role of Artificial Intelligence & Automation in Indian Banking & KYC/AML Compliance", outline: "Intro: Shift to AI-led underwriting & RegTech • Body: Fraud detection, real-time AML alerts, chatbots • Risks: Algorithmic bias, data privacy, black-box models • Way Forward: Explainable AI & RBI guardrails." },
+        { id: "es4", title: "4. Balancing Economic Growth and Inflation under Flexible Inflation Targeting", outline: "Intro: 4% ± 2% mandate under Sec 45ZB • Body: Dec 2026 Repo 6.00%, GDP 7.5% vs CPI 5.3% • Trade-offs: Borrowing costs vs anchored expectations • Way Forward: Fiscal-monetary coordination." },
+        { id: "es5", title: "5. Women-Led Development and MSME Credit Growth in India", outline: "Intro: Formal credit gap for women-led MSMEs • Body: MUDRA, Stand-Up India, PSL micro targets (7.5%) • Barriers: Collateral, documentation • Way Forward: Cash-flow lending & Account Aggregator." },
+        { id: "es6", title: "6. Cybersecurity Risks and Digital Payment Fraud Prevention", outline: "Intro: Surge in UPI & mobile banking volume • Body: Phishing, mule accounts, unauthorized lending apps • Measures: 2FA, AI anomaly detection, Ombudsman redressal • Way Forward: Cyber drills & user awareness." },
+        { id: "es7", title: "7. Rising Household Debt vs. Financial Literacy in India", outline: "Intro: Shift from physical savings to unsecured retail credit • Body: Personal loans, BNPL, RBI risk-weight tightening • Risks: Over-leverage & low buffers • Way Forward: Schools/vernacular literacy & KFS." },
+        { id: "es8", title: "8. Green Finance and Sovereign Green Bonds for Net-Zero 2070", outline: "Intro: Capital needed for India's 2070 target • Body: SGrBs, renewables, EVs, green taxonomy • Challenges: Greenwashing, tenor mismatch • Way Forward: Blended finance & climate disclosures." }
+      ];
+
+      const PRECIS_LIST = [
+        { id: "pr1", title: "1. Digital Public Infrastructure (DPI) & UPI Globalisation", passage: "India’s Digital Public Infrastructure—anchored by Aadhaar identity verification, DigiLocker, and the Unified Payments Interface—has transformed the delivery of financial and citizen services at population scale. Unlike closed, proprietary networks, India’s open-API model fosters private innovation while maintaining public interoperability and minimal transaction costs. As UPI processes billions of real-time payments monthly, partner countries across Asia, the Middle East, and Africa are collaborating with Indian institutions to build instant cross-border remittance corridors. These linkages promise faster settlement, lower fees for migrant workers, and stronger trade connectivity. However, globalising domestic payment rails also raises complex regulatory considerations. Authorities must harmonise data localisation rules, anti-money laundering standards, and dispute-resolution frameworks across jurisdictions without sacrificing user convenience. Furthermore, as transaction volumes multiply internationally, operational resilience and round-the-clock cybersecurity become paramount. Sustaining India’s leadership in DPI will therefore depend not only on technological excellence, but also on diplomatic consensus, robust consumer safeguards, and continuous investment in fault-tolerant infrastructure that earns global trust." },
+        { id: "pr2", title: "2. Monetary Policy Transmission & Liquidity Management in India", passage: "Effective monetary policy depends on how smoothly and rapidly changes in the central bank’s policy repo rate transmit to commercial bank lending and deposit rates. In India, the Reserve Bank deploys the Liquidity Adjustment Facility corridor—bounded by the Standing Deposit Facility floor and the Marginal Standing Facility ceiling—to keep short-term money market rates closely aligned with the repo rate. The introduction of external benchmark lending rates has significantly accelerated transmission for retail and micro-enterprise loans. Nevertheless, challenges persist. Fixed-rate term deposits adjust more slowly than floating-rate loans, compressing bank margins during rate-cut cycles and delaying full pass-through. Seasonal shifts in government cash balances, festive currency demand, and volatile foreign capital flows also create abrupt liquidity swings that require proactive open market operations and variable-rate repo auctions. Consequently, modern central banking requires a delicate balance: steering systemic liquidity with precision while communicating policy intent clearly so households, businesses, and bond markets form stable inflation expectations." },
+        { id: "pr3", title: "3. Strengthening Corporate Governance in NBFCs and Co-operative Banks", passage: "Non-Banking Financial Companies and urban co-operative banks play an indispensable role in extending last-mile credit to small traders, rural households, and emerging enterprises often underserved by large commercial lenders. However, past episodes of governance lapses, asset-liability mismatches, and weak internal controls have demonstrated how localised failures can undermine broader financial stability and depositor confidence. In response, regulators have progressively adopted scale-based supervision, aligning risk-management standards, board independence requirements, and capital buffers with the systemic footprint of each entity. Mandating independent chief risk officers, rigorous audit committees, and timely disclosure of stressed assets helps detect vulnerabilities before they escalate. Equally important is cultivating an ethical organisational culture where short-term growth targets never override prudent underwriting or fair customer treatment. Ultimately, resilient governance—backed by transparent supervision and modernised technology—is essential to ensure that NBFCs and co-operative banks continue driving inclusive economic growth safely." }
+      ];
+
+      const GD_TOPICS = [
+        { id: "gd1", tag: "GD • 20M", title: "Repo Rate at 6.00%: Growth (7.5%) vs Inflation (5.3%)", points: "Anchor inflation expectations while safeguarding MSME credit & capex." },
+        { id: "gd2", tag: "Case Study • 20M", title: "Ending Loan–Insurance Mis-selling (Jan 2027 Rules)", points: "Role of KFS, transparent pricing, consent audits & Ombudsman analytics." },
+        { id: "gd3", tag: "GD • 20M", title: "CBDC (e-Rupee) vs UPI in India's Digital Payments", points: "Offline sovereign legal tender, programmable DBT, complementary rails." },
+        { id: "gd4", tag: "Interview • 20M", title: "AI & Automated KYC/AML in Indian Banking", points: "False-positive reduction, explainable AI, privacy & bias mitigation." },
+        { id: "gd5", tag: "GD • 20M", title: "Climate Risk & Sovereign Green Bonds for Net-Zero 2070", points: "Green taxonomy, transition finance & avoiding greenwashing." },
+        { id: "gd6", tag: "Case Study • 20M", title: "Higher-Frequency (4x/month) Credit Bureau Reporting", points: "Faster score updates, early delinquency detection & borrower fairness." },
+        { id: "gd7", tag: "GD • 20M", title: "Rising Household Unsecured Debt vs Financial Literacy", points: "Risk-weight hikes, BNPL guardrails & vernacular borrower education." },
+        { id: "gd8", tag: "Interview • 20M", title: "Why RBI Grade A (CSG Cadre) & Central Banking?", points: "Blend of policy execution, operational excellence & public service." },
+        { id: "gd9", tag: "GD • 20M", title: "Co-operative Banks & NBFC Governance Reforms", points: "Scale-based regulation, ALM discipline & depositor trust." },
+        { id: "gd10", tag: "Interview • 20M", title: "Globalising UPI: Benefits & Cross-Border Challenges", points: "Remittance costs, data localisation & AML harmonisation." }
+      ];
+
+      const PLAN_21 = Array.from({ length: 21 }, (_, i) => {
+        const d = new Date("2026-12-28T00:00:00+05:30");
+        d.setDate(d.getDate() + i);
+        const dateStr = d.toLocaleDateString("en-US", { month: "short", day: "2-digit" });
+        const p1 = ["Reasoning: Syllogism & Seating", "Quant: DI Caselet + Number Series", "English: RC + Error Spotting", "Reasoning: Blood Rel & Coding", "Quant: SI/CI, Profit-Loss, Boats", "Full PYQ Mock Quiz (Sprint)", "Error Log Audit + Weak Areas"];
+        const p2 = ["GA: Dec 2026 MPC & Rates", "Descriptive: Essay 1 (200–250w)", "GA: RBI Bulletin & Dec Circulars", "Descriptive: Precis (85–95w)", "GA: Basel III, PSL & DICGC", "Descriptive: Essay 2 (200–250w)", "GD & Interview: 60s Pitch"];
+        return { day: i + 1, date: dateStr, p1: p1[i % 7], p2: p2[i % 7] };
+      });
+
+      /* =====================================================
+         2. STATE & PERSISTENCE (Preserves original key)
+         ===================================================== */
+      const LS_KEY = "m_rbi_machine_mind_v1";
+      function defaultState() {
+        return {
+          tab: "home", room: "reasoning", roomChip: "All", gaChip: "All", mockChip: "All", errChip: "All",
+          roomAns: {}, gaAns: {}, mockAns: {},
+          caUpdates: DEFAULT_CA.slice(), gaMcqs: DEFAULT_GA_MCQS.slice(),
+          errorLog: [], trackerDone: [], confRatings: {},
+          selectedEssay: "es1", selectedPrecis: "pr1", essayDrafts: {}, precisDrafts: {}
+        };
+      }
+      let state = (function () {
+        try { const r = localStorage.getItem(LS_KEY); return r ? Object.assign(defaultState(), JSON.parse(r)) : defaultState(); }
+        catch { return defaultState(); }
+      })();
+
+      function save() {
+        try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch {}
+        updateBadgesAndTiles();
+      }
+      const $ = id => document.getElementById(id);
+
+      function toast(msg, cls) {
+        const el = document.createElement("div");
+        el.className = "toast" + (cls ? " " + cls : "");
+        el.textContent = msg;
+        $("toasts").appendChild(el);
+        setTimeout(() => { el.style.opacity = "0"; setTimeout(() => el.remove(), 250); }, 2200);
+      }
+
+      function addError(q, origin) {
+        if (!q || state.errorLog.some(e => e.id === q.id)) return;
+        state.errorLog.unshift({
+          id: q.id, section: q.section || "GA", tag: q.subtopic || q.topic || origin,
+          source: q.source || "PYQ", question: q.question,
+          correct: String.fromCharCode(65 + q.answer) + ". " + q.options[q.answer],
+          explanation: q.explanation
+        });
+      }
+      function getAllPool() { return [...REASONING_QS, ...QUANT_QS, ...ENGLISH_QS, ...state.gaMcqs]; }
+
+      function updateBadgesAndTiles() {
+        $("d-ga").textContent = state.gaMcqs.length;
+        $("d-mock").textContent = getAllPool().length + " Qs";
+        $("d-err").textContent = state.errorLog.length;
+        $("d-trk").textContent = state.trackerDone.length + "/21";
+        $("tile-badge-err").textContent = state.errorLog.length + " Saved";
+        $("tile-badge-trk").textContent = state.trackerDone.length + " / 21";
+        $("tile-stat-ga").textContent = `${state.gaMcqs.length} GA Qs • ${state.caUpdates.length} Updates`;
+
+        const pct = Math.round((state.trackerDone.length / 21) * 100);
+        $("tile-trk-bar").style.width = pct + "%";
+
+        let ok = 0, bad = 0;
+        getAllPool().forEach(q => {
+          const ans = state.roomAns[q.id] !== undefined ? state.roomAns[q.id] : state.mockAns[q.id];
+          if (ans !== undefined) { if (ans === q.answer) ok++; else bad++; }
+        });
+        const solved = ok + bad;
+        const acc = solved ? Math.round((ok / solved) * 100) : 0;
+        $("tile-stat-solved").textContent = `${solved} Solved • ${acc}% Acc`;
+        $("home-progress-summary").textContent = `${solved} Solved • ${acc}% Acc`;
+        $("tile-stat-mock").textContent = `Net Score: ${(ok - bad * 0.33).toFixed(2)}`;
+
+        const draftsStarted = Object.values(state.essayDrafts).filter(v => v && v.trim()).length + Object.values(state.precisDrafts).filter(v => v && v.trim()).length;
+        $("tile-stat-desc").textContent = `${draftsStarted} Draft${draftsStarted === 1 ? "" : "s"} Started`;
+      }
+
+      /* =====================================================
+         3. DRAWER, HERO CTAs & NAVIGATION
+         ===================================================== */
+      function openDrawer() { $("drawer").classList.add("open"); $("drawer-backdrop").classList.add("open"); }
+      function closeDrawer() { $("drawer").classList.remove("open"); $("drawer-backdrop").classList.remove("open"); }
+      $("btn-open-drawer").addEventListener("click", openDrawer);
+      $("btn-close-drawer").addEventListener("click", closeDrawer);
+      $("drawer-backdrop").addEventListener("click", closeDrawer);
+      $("brand-home").addEventListener("click", () => goTab("home"));
+      $("brand-home").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goTab("home"); } });
+      document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+      $("cta-start-free").addEventListener("click", () => {
+        trackEvent("start_free_preparation", { placement: "hero_primary" });
+        goTab("practice");
+      });
+      $("cta-explore-plan").addEventListener("click", () => {
+        trackEvent("view_plans", { placement: "hero_secondary" });
+        goTab("tracker");
+      });
+
+      window.goTab = function (tab) {
+        if (!$("tab-" + tab)) tab = "home";
+        state.tab = tab; save(); closeDrawer();
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+        $("tab-" + tab).classList.remove("hidden");
+        document.querySelectorAll(".drawer-item").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+        if (tab === "errorlog") renderErrorLog();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+      document.querySelectorAll(".drawer-item").forEach(b => b.addEventListener("click", () => goTab(b.dataset.tab)));
+
+      function tickCountdown() {
+        const diff = new Date("2027-01-18T09:00:00+05:30").getTime() - Date.now();
+        if (diff <= 0) { $("header-countdown").textContent = "EXAM DAY"; return; }
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        $("header-countdown").textContent = `${d}d ${String(h).padStart(2,"0")}h ${String(m).padStart(2,"0")}m`;
+      }
+
+      /* =====================================================
+         4. SECTION PRACTICE ROOMS
+         ===================================================== */
+      const ROOM_META = {
+        reasoning: { mins: 45, chips: ["All", "Syllogism", "Seating", "Blood Relations", "Coding-Decoding", "Inequality", "Direction Sense", "Input-Output", "Data Sufficiency", "Statement-Assumption"] },
+        quant: { mins: 45, chips: ["All", "Profit & Loss", "Compound Interest", "Time & Work", "Speed & Boats", "Mixture & Alligation", "Ratios & Ages", "Number Series", "Quadratic Equations", "Data Interpretation"] },
+        english: { mins: 15, chips: ["All", "Error Spotting", "Fill in the Blanks", "Para-jumbles", "Vocabulary", "Phrase Replacement", "RC Inference"] },
+        ga: { mins: 30, chips: ["All", "Banking & RBI Policy", "Economy & Budget", "Government Schemes & Indices", "SEBI & Financial Markets", "International Organisations", "Current Affairs Dec 2026"] }
+      };
+      function getRoomPool(room) {
+        if (room === "reasoning") return REASONING_QS;
+        if (room === "quant") return QUANT_QS;
+        if (room === "english") return ENGLISH_QS;
+        return state.gaMcqs;
+      }
+
+      let secTimer = null, secLeft = 45 * 60;
+      function updateSecTimer() { $("sec-timer").textContent = `${String(Math.floor(secLeft/60)).padStart(2,"0")}:${String(secLeft%60).padStart(2,"0")}`; }
+      function resetSecTimer(m) { clearInterval(secTimer); secTimer = null; secLeft = (m || ROOM_META[state.room]?.mins || 45) * 60; updateSecTimer(); $("sec-timer-toggle").textContent = "Start"; }
+      $("sec-timer-toggle").addEventListener("click", () => {
+        if (secTimer) { clearInterval(secTimer); secTimer = null; $("sec-timer-toggle").textContent = "Resume"; return; }
+        $("sec-timer-toggle").textContent = "Pause";
+        secTimer = setInterval(() => {
+          secLeft = Math.max(0, secLeft - 1); updateSecTimer();
+          if (secLeft === 0) { clearInterval(secTimer); secTimer = null; $("sec-timer-toggle").textContent = "Done"; toast("Section timer complete!", "amber"); }
+        }, 1000);
+      });
+      $("sec-timer-reset").addEventListener("click", () => resetSecTimer());
+
+      function switchRoom(room) {
+        state.room = room; state.roomChip = "All"; save();
+        document.querySelectorAll(".room-btn").forEach(b => b.classList.toggle("active", b.dataset.room === room));
+        const isMcq = !!ROOM_META[room];
+        $("room-mcq-wrap").classList.toggle("hidden", !isMcq);
+        $("room-alt-msg").classList.toggle("hidden", isMcq);
+        $("sec-score-wrap").classList.toggle("hidden", !isMcq);
+        if (isMcq) { resetSecTimer(ROOM_META[room].mins); renderRoomChips(); renderRoomMcqs(); updateRoomScore(); }
+        else {
+          $("room-alt-title").textContent = room === "descriptive" ? "Paper II Descriptive Simulator (8 Essays + 3 Precis)" : "GD & Interview Prep (10 Prompts, 40 Marks)";
+          $("room-alt-btn").onclick = () => goTab(room === "descriptive" ? "descriptive" : "interview");
+        }
+      }
+      document.querySelectorAll(".room-btn").forEach(b => b.addEventListener("click", () => switchRoom(b.dataset.room)));
+
+      function renderRoomChips() {
+        $("room-chips").innerHTML = ROOM_META[state.room].chips.map(c => `<button class="chip ${state.roomChip === c ? "active" : ""}" data-c="${c}">${c}</button>`).join("");
+        $("room-chips").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.roomChip = b.dataset.c; renderRoomChips(); renderRoomMcqs(); }));
+      }
+
+      function renderMcqCard(q, i, sel, saved, ns) {
+        const done = sel !== undefined;
+        return `
+          <div class="card">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="mono" style="font-size:0.72rem; color:var(--muted);">#${i + 1}</span>
+                <span class="pill cyan">${q.source}</span>
+                <span class="pill blue">${q.subtopic || q.topic}</span>
+              </div>
+              <button class="btn btn-sm ${saved ? "btn-crimson" : ""}" data-bm="${q.id}" data-ns="${ns}">${saved ? "★ In Error Log" : "☆ Bookmark"}</button>
+            </div>
+            <div style="font-size:0.9rem; font-weight:600; color:#fff;">${q.question}</div>
+            <div class="options-grid">
+              ${q.options.map((o, oi) => {
+                let cls = "opt-btn";
+                if (done) { if (oi === q.answer) cls += " correct"; else if (oi === sel) cls += " wrong"; }
+                return `<button class="${cls}" data-qid="${q.id}" data-oi="${oi}" data-ns="${ns}" ${done ? "disabled" : ""}><span class="opt-key">${String.fromCharCode(65+oi)}</span><span>${o}</span></button>`;
+              }).join("")}
+            </div>
+            ${done ? `<div class="exp-box"><strong style="color:${sel === q.answer ? "var(--emerald)" : "var(--crimson)"};">${sel === q.answer ? "✓ +1.00 Correct" : "✗ -0.33 Wrong"}</strong> — ${q.explanation}</div>` : ""}
+          </div>`;
+      }
+
+      function renderRoomMcqs() {
+        const pool = getRoomPool(state.room);
+        const list = state.roomChip === "All" ? pool : pool.filter(q => (q.subtopic || q.topic) === state.roomChip);
+        $("room-mcq-list").innerHTML = list.map((q, i) => renderMcqCard(q, i, state.roomAns[q.id], state.errorLog.some(e => e.id === q.id), "room")).join("");
+        bindMcqEvents($("room-mcq-list"), pool, "roomAns", () => { renderRoomMcqs(); updateRoomScore(); });
+      }
+      function updateRoomScore() {
+        const pool = getRoomPool(state.room); let ok = 0, bad = 0;
+        pool.forEach(q => { if (state.roomAns[q.id] !== undefined) { if (state.roomAns[q.id] === q.answer) ok++; else bad++; } });
+        $("sec-ok").textContent = ok; $("sec-bad").textContent = bad; $("sec-net").textContent = (ok - bad * 0.33).toFixed(2);
+      }
+      $("btn-reset-room").addEventListener("click", () => { getRoomPool(state.room).forEach(q => delete state.roomAns[q.id]); save(); renderRoomMcqs(); updateRoomScore(); toast("Room reset"); });
+
+      function bindMcqEvents(container, pool, storeKey, rerender) {
+        container.querySelectorAll(".opt-btn").forEach(b => b.addEventListener("click", () => {
+          const id = b.dataset.qid, oi = Number(b.dataset.oi);
+          const q = pool.find(x => x.id === id);
+          state[storeKey][id] = oi;
+          if (oi !== q.answer) { addError(q, storeKey); toast("Wrong (-0.33) — Added to Error Log", "red"); }
+          else toast("Correct (+1.00)!", "green");
+          save(); rerender();
+        }));
+        container.querySelectorAll("[data-bm]").forEach(b => b.addEventListener("click", () => {
+          const id = b.dataset.bm;
+          if (state.errorLog.some(e => e.id === id)) state.errorLog = state.errorLog.filter(e => e.id !== id);
+          else addError(pool.find(x => x.id === id), storeKey);
+          save(); rerender();
+        }));
+      }
+
+      /* =====================================================
+         5. GA HUB & LIVE RSS
+         ===================================================== */
+      $("btn-fetch-rss").addEventListener("click", async () => {
+        $("rss-status").textContent = "Status: Fetching...";
+        try {
+          const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent($("rss-url").value));
+          const data = await res.json();
+          if (!Array.isArray(data.items)) throw new Error();
+          let added = 0;
+          data.items.slice(0, 6).forEach(it => {
+            if (!state.caUpdates.some(u => u.title === it.title)) {
+              state.caUpdates.unshift({ id: "rss-" + Date.now() + Math.random(), date: (it.pubDate || "Live").slice(0, 10), topic: "Live RSS Feed", title: it.title, summary: String(it.description || "").replace(/<[^>]*>/g, "").slice(0, 160) });
+              added++;
+            }
+          });
+          save(); renderCA(); $("rss-status").textContent = `Status: Synced (+${added} new)`; toast(`Fetched ${added} items`, "green");
+        } catch { $("rss-status").textContent = "Status: Offline / Cached"; toast("RSS unreachable — showing cached notes", "amber"); }
+      });
+
+      function renderCA() {
+        $("ca-count").textContent = state.caUpdates.length + " items";
+        $("ca-list").innerHTML = state.caUpdates.map(u => `<div class="card"><div class="flex flex-wrap justify-between gap-2 mb-2"><span class="pill cyan">${u.date}</span><span class="pill amber">${u.topic}</span></div><div style="font-weight:700; font-size:0.86rem; color:#fff; margin-bottom:4px;">${u.title}</div><div style="font-size:0.78rem; color:var(--muted);">${u.summary}</div></div>`).join("");
+      }
+
+      $("mode-note").addEventListener("click", () => { $("form-note").classList.remove("hidden"); $("form-mcq").classList.add("hidden"); $("mode-note").className = "btn btn-sm btn-cyan"; $("mode-mcq").className = "btn btn-sm"; });
+      $("mode-mcq").addEventListener("click", () => { $("form-mcq").classList.remove("hidden"); $("form-note").classList.add("hidden"); $("mode-mcq").className = "btn btn-sm btn-cyan"; $("mode-note").className = "btn btn-sm"; });
+
+      $("form-note").addEventListener("submit", e => { e.preventDefault(); state.caUpdates.unshift({ id: "n-" + Date.now(), date: $("n-date").value.trim(), topic: $("n-topic").value.trim(), title: $("n-title").value.trim(), summary: $("n-summary").value.trim() }); save(); renderCA(); e.target.reset(); toast("Note saved", "green"); });
+      $("form-mcq").addEventListener("submit", e => { e.preventDefault(); state.gaMcqs.unshift({ id: "g-" + Date.now(), section: "GA", topic: $("m-topic").value, source: $("m-source").value.trim(), question: $("m-q").value.trim(), options: [$("m-o0").value.trim(), $("m-o1").value.trim(), $("m-o2").value.trim(), $("m-o3").value.trim()], answer: Number($("m-ans").value), explanation: $("m-exp").value.trim() }); save(); renderGABank(); e.target.reset(); toast("GA MCQ saved", "green"); });
+
+      $("btn-sample-json").addEventListener("click", () => {
+        $("ga-json-box").value = JSON.stringify({ updates: [{ date: "2026-12-28", topic: "RBI Circular, Dec 2026", title: "Sample RBI Note", summary: "Replace with weekly updates." }], mcqs: [{ topic: "Banking & RBI Policy", source: "RBI Bulletin, Dec 2026", question: "KFS stands for?", options: ["Key Fact Statement", "Key Fund Scheme", "Know Finance Status", "None"], answer: 0, explanation: "Key Fact Statement." }] }, null, 2);
+      });
+      $("btn-merge-json").addEventListener("click", () => {
+        try {
+          const p = JSON.parse($("ga-json-box").value); let u = 0, m = 0;
+          (p.updates || []).forEach(x => { if (x.title && !state.caUpdates.some(a => a.title === x.title)) { state.caUpdates.unshift(Object.assign({ id: "u-" + Date.now() + Math.random() }, x)); u++; } });
+          (p.mcqs || []).forEach(x => { if (x.question && !state.gaMcqs.some(a => a.question === x.question)) { state.gaMcqs.unshift(Object.assign({ id: "m-" + Date.now() + Math.random(), section: "GA", source: x.source || "Custom JSON" }, x)); m++; } });
+          save(); renderCA(); renderGABank(); toast(`Merged +${u} notes & +${m} MCQs`, "green");
+        } catch { toast("Invalid JSON", "red"); }
+      });
+
+      function renderGAChips() {
+        $("ga-topic-chips").innerHTML = ROOM_META.ga.chips.map(t => `<button class="chip ${state.gaChip === t ? "active" : ""}" data-t="${t}">${t}</button>`).join("");
+        $("ga-topic-chips").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.gaChip = b.dataset.t; renderGAChips(); renderGABank(); }));
+      }
+      function renderGABank() {
+        const list = state.gaChip === "All" ? state.gaMcqs : state.gaMcqs.filter(m => m.topic === state.gaChip);
+        $("ga-bank-count").textContent = list.length + " Qs";
+        $("ga-bank-list").innerHTML = list.map((q, i) => renderMcqCard(q, i, state.gaAns[q.id], state.errorLog.some(e => e.id === q.id), "ga")).join("");
+        bindMcqEvents($("ga-bank-list"), state.gaMcqs, "gaAns", renderGABank);
+      }
+
+      /* =====================================================
+         6. FULL PYQ MOCK QUIZ
+         ===================================================== */
+      let sprintTimer = null, sprintLeft = 600;
+      $("btn-sprint").addEventListener("click", () => {
+        if (sprintTimer) { clearInterval(sprintTimer); sprintTimer = null; $("btn-sprint").textContent = "Resume"; return; }
+        $("btn-sprint").textContent = "Pause";
+        sprintTimer = setInterval(() => {
+          sprintLeft = Math.max(0, sprintLeft - 1);
+          $("sprint-clock").textContent = `${String(Math.floor(sprintLeft/60)).padStart(2,"0")}:${String(sprintLeft%60).padStart(2,"0")}`;
+          if (sprintLeft === 0) { clearInterval(sprintTimer); sprintTimer = null; sprintLeft = 600; $("btn-sprint").textContent = "10m Sprint"; toast("Sprint finished!", "amber"); }
+        }, 1000);
+      });
+
+      function renderMockChips() {
+        $("mock-chips").innerHTML = ["All", "Reasoning", "Quant & DI", "English", "GA"].map(s => `<button class="chip ${state.mockChip === s ? "active" : ""}" data-s="${s}">${s}</button>`).join("");
+        $("mock-chips").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.mockChip = b.dataset.s; renderMockChips(); renderMockList(); }));
+      }
+      function renderMockList() {
+        const pool = getAllPool();
+        const list = state.mockChip === "All" ? pool : pool.filter(q => q.section === state.mockChip);
+        $("mock-list").innerHTML = list.map((q, i) => renderMcqCard(q, i, state.mockAns[q.id], state.errorLog.some(e => e.id === q.id), "mock")).join("");
+        bindMcqEvents($("mock-list"), pool, "mockAns", () => { renderMockList(); updateMockScore(); });
+      }
+      function updateMockScore() {
+        const pool = getAllPool(); let ok = 0, bad = 0;
+        pool.forEach(q => { if (state.mockAns[q.id] !== undefined) { if (state.mockAns[q.id] === q.answer) ok++; else bad++; } });
+        $("mock-ok").textContent = ok; $("mock-bad").textContent = bad; $("mock-net").textContent = (ok - bad * 0.33).toFixed(2);
+      }
+      $("btn-reset-mock").addEventListener("click", () => { state.mockAns = {}; save(); renderMockList(); updateMockScore(); toast("Mock reset"); });
+
+      /* =====================================================
+         7. DESCRIPTIVE SIMULATOR (8 ESSAYS + 3 PRECIS)
+         ===================================================== */
+      let descTimer = null, descLeft = 45 * 60;
+      function updateDescClock() { $("desc-clock").textContent = `${String(Math.floor(descLeft/60)).padStart(2,"0")}:${String(descLeft%60).padStart(2,"0")}`; }
+      $("desc-toggle").addEventListener("click", () => {
+        if (descTimer) { clearInterval(descTimer); descTimer = null; $("desc-toggle").textContent = "Resume"; return; }
+        $("desc-toggle").textContent = "Pause";
+        descTimer = setInterval(() => {
+          descLeft = Math.max(0, descLeft - 1); updateDescClock();
+          if (descLeft === 0) { clearInterval(descTimer); descTimer = null; $("desc-toggle").textContent = "Time Up"; toast("45m Finished!", "amber"); }
+        }, 1000);
+      });
+      $("desc-reset").addEventListener("click", () => { clearInterval(descTimer); descTimer = null; descLeft = 45 * 60; updateDescClock(); $("desc-toggle").textContent = "Start 45m"; });
+
+      const countWords = s => (s.trim() ? s.trim().split(/\s+/).length : 0);
+      function initDescriptive() {
+        $("essay-select").innerHTML = ESSAYS.map(e => `<option value="${e.id}">${e.title}</option>`).join("");
+        $("essay-select").value = state.selectedEssay;
+        $("precis-select").innerHTML = PRECIS_LIST.map(p => `<option value="${p.id}">${p.title}</option>`).join("");
+        $("precis-select").value = state.selectedPrecis;
+
+        function loadEssay() {
+          const item = ESSAYS.find(x => x.id === state.selectedEssay) || ESSAYS[0];
+          $("essay-outline").innerHTML = `<strong style="color:#fff;">Outline / Framework Hint:</strong> ${item.outline}`;
+          $("essay-textarea").value = state.essayDrafts[item.id] || "";
+          updateWC($("essay-textarea").value, $("wc-essay"), 200, 250);
+        }
+        function loadPrecis() {
+          const item = PRECIS_LIST.find(x => x.id === state.selectedPrecis) || PRECIS_LIST[0];
+          $("precis-passage").innerHTML = `<strong style="color:#fff;">Passage (~260 words):</strong> ${item.passage}`;
+          $("precis-textarea").value = state.precisDrafts[item.id] || "";
+          updateWC($("precis-textarea").value, $("wc-precis"), 85, 95);
+        }
+        function updateWC(val, badge, min, max) {
+          const w = countWords(val);
+          badge.textContent = `${w} words (${min}–${max})`;
+          badge.className = "pill " + (w >= min && w <= max ? "emerald" : w > max ? "crimson" : "");
+        }
+
+        $("essay-select").addEventListener("change", e => { state.selectedEssay = e.target.value; save(); loadEssay(); });
+        $("precis-select").addEventListener("change", e => { state.selectedPrecis = e.target.value; save(); loadPrecis(); });
+        $("essay-textarea").addEventListener("input", e => { state.essayDrafts[state.selectedEssay] = e.target.value; save(); updateWC(e.target.value, $("wc-essay"), 200, 250); $("desc-save-msg").textContent = "Auto-saved at " + new Date().toLocaleTimeString(); });
+        $("precis-textarea").addEventListener("input", e => { state.precisDrafts[state.selectedPrecis] = e.target.value; save(); updateWC(e.target.value, $("wc-precis"), 85, 95); $("desc-save-msg").textContent = "Auto-saved at " + new Date().toLocaleTimeString(); });
+
+        loadEssay(); loadPrecis();
+      }
+
+      $("desc-export").addEventListener("click", () => {
+        let txt = "GRADEA ACADEMY (MachineMind) — DESCRIPTIVE ENGLISH DRAFTS\n\n=== ESSAYS ===\n";
+        ESSAYS.forEach(e => { if (state.essayDrafts[e.id]) txt += `\n${e.title}\n${state.essayDrafts[e.id]}\n`; });
+        txt += "\n=== PRECIS ===\n";
+        PRECIS_LIST.forEach(p => { if (state.precisDrafts[p.id]) txt += `\n${p.title}\n${state.precisDrafts[p.id]}\n`; });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain" }));
+        a.download = "gradea_academy_descriptive_drafts.txt";
+        a.click();
+        toast("Drafts exported (.txt)", "green");
+      });
+
+      /* =====================================================
+         8. GD & INTERVIEW PREP (10 PROMPTS)
+         ===================================================== */
+      let gdTimer = null, gdLeft = 60;
+      $("gd-toggle").addEventListener("click", () => {
+        if (gdTimer) { clearInterval(gdTimer); gdTimer = null; $("gd-toggle").textContent = "Resume"; return; }
+        $("gd-toggle").textContent = "Pause";
+        gdTimer = setInterval(() => {
+          gdLeft = Math.max(0, gdLeft - 1); $("gd-clock").textContent = gdLeft + "s";
+          if (gdLeft === 0) { clearInterval(gdTimer); gdTimer = null; $("gd-toggle").textContent = "Start 60s Pitch"; toast("60s pitch complete!", "green"); }
+        }, 1000);
+      });
+      $("gd-reset").addEventListener("click", () => { clearInterval(gdTimer); gdTimer = null; gdLeft = 60; $("gd-clock").textContent = "60s"; $("gd-toggle").textContent = "Start 60s Pitch"; });
+
+      function renderGD() {
+        $("gd-list").innerHTML = GD_TOPICS.map(t => {
+          const c = state.confRatings[t.id] || "";
+          return `<div class="card">
+            <span class="pill crimson mb-2">${t.tag}</span>
+            <div style="font-size:0.9rem; font-weight:700; color:#fff; margin-bottom:4px;">${t.title}</div>
+            <div style="font-size:0.78rem; color:var(--muted); margin-bottom:10px;"><strong style="color:#cbd5e1;">Talking Points:</strong> ${t.points}</div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span style="font-size:0.72rem; color:var(--muted);">Confidence:</span>
+              <button class="conf-btn ${c === "low" ? "active-low" : ""}" data-id="${t.id}" data-lv="low">Low</button>
+              <button class="conf-btn ${c === "med" ? "active-med" : ""}" data-id="${t.id}" data-lv="med">Medium</button>
+              <button class="conf-btn ${c === "high" ? "active-high" : ""}" data-id="${t.id}" data-lv="high">High</button>
+            </div>
+          </div>`;
+        }).join("");
+        $("gd-list").querySelectorAll(".conf-btn").forEach(b => b.addEventListener("click", () => { state.confRatings[b.dataset.id] = b.dataset.lv; save(); renderGD(); }));
+      }
+
+      /* =====================================================
+         9. ERROR LOG & 21-DAY TRACKER
+         ===================================================== */
+      function renderErrorLog() {
+        $("err-chips").innerHTML = ["All", "Reasoning", "Quant & DI", "English", "GA"].map(s => `<button class="chip ${state.errChip === s ? "active" : ""}" data-s="${s}">${s}</button>`).join("");
+        $("err-chips").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { state.errChip = b.dataset.s; renderErrorLog(); }));
+        const list = state.errChip === "All" ? state.errorLog : state.errorLog.filter(e => e.section === state.errChip);
+        if (!list.length) { $("err-list").innerHTML = `<div class="card" style="text-align:center; color:var(--muted); font-size:0.82rem;">No saved mistakes or bookmarks in this filter.</div>`; return; }
+        $("err-list").innerHTML = list.map(e => `<div class="card" style="border-color:rgba(239,68,68,0.35);">
+          <div class="flex flex-wrap justify-between gap-2 mb-2">
+            <div class="flex flex-wrap gap-2"><span class="pill cyan">${e.source}</span><span class="pill crimson">${e.section} • ${e.tag}</span></div>
+            <button class="btn btn-sm btn-emerald" data-rm="${e.id}">Mark Mastered ✓</button>
+          </div>
+          <div style="font-size:0.86rem; font-weight:600; color:#fff; margin-bottom:4px;">${e.question}</div>
+          <div style="font-size:0.78rem; color:var(--emerald);"><strong>Correct:</strong> ${e.correct}</div>
+          <div style="font-size:0.76rem; color:var(--muted); margin-top:2px;">${e.explanation}</div>
+        </div>`).join("");
+        $("err-list").querySelectorAll("[data-rm]").forEach(b => b.addEventListener("click", () => { state.errorLog = state.errorLog.filter(x => x.id !== b.dataset.rm); save(); renderErrorLog(); }));
+      }
+      $("btn-clear-err").addEventListener("click", () => { state.errorLog = []; save(); renderErrorLog(); toast("Error Log cleared"); });
+
+      function renderTracker() {
+        $("trk-grid").innerHTML = PLAN_21.map(d => {
+          const done = state.trackerDone.includes(d.day);
+          return `<button class="day-card ${done ? "done" : ""}" data-day="${d.day}"><span class="chk">${done ? "✓" : ""}</span><div><div class="mono" style="font-size:0.7rem; font-weight:700; color:${done ? "var(--emerald)" : "var(--cyan)"};">DAY ${String(d.day).padStart(2,"0")} • ${d.date}</div><div class="day-txt" style="font-size:0.8rem; margin-top:2px;"><strong>P1:</strong> ${d.p1}</div><div class="day-txt" style="font-size:0.75rem; color:var(--muted);"><strong>P2/GA:</strong> ${d.p2}</div></div></button>`;
+        }).join("");
+        $("trk-grid").querySelectorAll(".day-card").forEach(b => b.addEventListener("click", () => {
+          const day = Number(b.dataset.day); const i = state.trackerDone.indexOf(day);
+          if (i > -1) state.trackerDone.splice(i, 1); else state.trackerDone.push(day);
+          save(); renderTracker();
+        }));
+        const pct = Math.round((state.trackerDone.length / 21) * 100);
+        $("trk-done").textContent = state.trackerDone.length;
+        $("trk-bar").style.width = pct + "%";
+      }
+      $("btn-reset-trk").addEventListener("click", () => { state.trackerDone = []; save(); renderTracker(); toast("Tracker reset"); });
+
+      /* Global Backup Export/Import */
+      $("btn-export-all").addEventListener("click", () => {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: "GradeA Academy", exportedAt: new Date().toISOString(), state }, null, 2)], { type: "application/json" }));
+        a.download = "gradea_academy_backup.json";
+        a.click();
+        toast("Backup exported!", "green");
+      });
+      $("btn-import-all").addEventListener("click", () => $("backupInput").click());
+      $("backupInput").addEventListener("change", ev => {
+        const f = ev.target.files[0]; if (!f) return;
+        const r = new FileReader();
+        r.onload = e => {
+          try {
+            const p = JSON.parse(e.target.result);
+            if (p.state) state = Object.assign(defaultState(), p.state);
+            save(); initAll(); toast("Backup restored!", "green");
+          } catch { toast("Invalid backup JSON", "red"); }
+        };
+        r.readAsText(f); ev.target.value = "";
+      });
+
+      function initAll() {
+        tickCountdown();
+        goTab(state.tab || "home");
+        switchRoom(state.room || "reasoning");
+        renderCA();
+        renderGAChips();
+        renderGABank();
+        renderMockChips();
+        renderMockList();
+        updateMockScore();
+        initDescriptive();
+        renderGD();
+        renderErrorLog();
+        renderTracker();
+        updateBadgesAndTiles();
+        trackEvent("page_view", { page_title: document.title });
+      }
+      initAll();
+      setInterval(tickCountdown, 1000);
+    })();
+  </script>
+</body>
+</html>
